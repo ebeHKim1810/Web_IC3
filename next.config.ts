@@ -4,6 +4,8 @@ const config: NextConfig = {
   // PGlite có file WASM, không được đóng gói chung.
   serverExternalPackages: ["@electric-sql/pglite", "postgres"],
   poweredByHeader: false,
+  // Không để Next.js tự tạo AGENTS.md; hướng dẫn dự án nằm ở CLAUDE.md.
+  agentRules: false,
   // Cho phép bản build của test dùng thư mục riêng, không đụng bản đang chạy.
   distDir: process.env.NEXT_DIST_DIR || ".next",
   async headers() {
