@@ -1,0 +1,1662 @@
+{
+  "id": "e4849dea-c87a-488b-8937-fdfa026b8ec8",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.bai_hoc": {
+      "name": "bai_hoc",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "thu_tu": {
+          "name": "thu_tu",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "hinh": {
+          "name": "hinh",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ghi_nho": {
+          "name": "ghi_nho",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tu_khoa": {
+          "name": "tu_khoa",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "trang_thai": {
+          "name": "trang_thai",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'nhap'"
+        },
+        "an": {
+          "name": "an",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "sua_tren_web": {
+          "name": "sua_tren_web",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "hash": {
+          "name": "hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "sua_luc": {
+          "name": "sua_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "bai_hoc_dao": {
+          "name": "bai_hoc_dao",
+          "columns": [
+            {
+              "expression": "dao_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "bai_hoc_dao_id_dao_id_fk": {
+          "name": "bai_hoc_dao_id_dao_id_fk",
+          "tableFrom": "bai_hoc",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.cai_dat": {
+      "name": "cai_dat",
+      "schema": "",
+      "columns": {
+        "khoa": {
+          "name": "khoa",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "gia_tri": {
+          "name": "gia_tri",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.cau_hoi": {
+      "name": "cau_hoi",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bai_hoc_id": {
+          "name": "bai_hoc_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "muc_dich": {
+          "name": "muc_dich",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "thu_tu": {
+          "name": "thu_tu",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "dang": {
+          "name": "dang",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ky_nang": {
+          "name": "ky_nang",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "do_kho": {
+          "name": "do_kho",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "noi_dung": {
+          "name": "noi_dung",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "trang_thai": {
+          "name": "trang_thai",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'nhap'"
+        },
+        "an": {
+          "name": "an",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "sua_tren_web": {
+          "name": "sua_tren_web",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "hash": {
+          "name": "hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "sua_luc": {
+          "name": "sua_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "cau_hoi_dao": {
+          "name": "cau_hoi_dao",
+          "columns": [
+            {
+              "expression": "dao_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "cau_hoi_bai": {
+          "name": "cau_hoi_bai",
+          "columns": [
+            {
+              "expression": "bai_hoc_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "cau_hoi_dao_id_dao_id_fk": {
+          "name": "cau_hoi_dao_id_dao_id_fk",
+          "tableFrom": "cau_hoi",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "cau_hoi_bai_hoc_id_bai_hoc_id_fk": {
+          "name": "cau_hoi_bai_hoc_id_bai_hoc_id_fk",
+          "tableFrom": "cau_hoi",
+          "tableTo": "bai_hoc",
+          "columnsFrom": [
+            "bai_hoc_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.cau_tra_loi": {
+      "name": "cau_tra_loi",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "luot_lam_id": {
+          "name": "luot_lam_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "cau_hoi_id": {
+          "name": "cau_hoi_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "thu_tu": {
+          "name": "thu_tu",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ban_chup": {
+          "name": "ban_chup",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tra_loi": {
+          "name": "tra_loi",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "cac_lan": {
+          "name": "cac_lan",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "so_lan": {
+          "name": "so_lan",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        },
+        "dung": {
+          "name": "dung",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "xong": {
+          "name": "xong",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "luc": {
+          "name": "luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "tra_loi_luot_thu_tu": {
+          "name": "tra_loi_luot_thu_tu",
+          "columns": [
+            {
+              "expression": "luot_lam_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "thu_tu",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "tra_loi_cau": {
+          "name": "tra_loi_cau",
+          "columns": [
+            {
+              "expression": "cau_hoi_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "cau_tra_loi_luot_lam_id_luot_lam_id_fk": {
+          "name": "cau_tra_loi_luot_lam_id_luot_lam_id_fk",
+          "tableFrom": "cau_tra_loi",
+          "tableTo": "luot_lam",
+          "columnsFrom": [
+            "luot_lam_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.dao": {
+      "name": "dao",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "level": {
+          "name": "level",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "so": {
+          "name": "so",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "mo_ta": {
+          "name": "mo_ta",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nhan_vat": {
+          "name": "nhan_vat",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "dao_level_so": {
+          "name": "dao_level_so",
+          "columns": [
+            {
+              "expression": "level",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "so",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.file_pdf": {
+      "name": "file_pdf",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "loai": {
+          "name": "loai",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "khoa_luu": {
+          "name": "khoa_luu",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "hash_nguon": {
+          "name": "hash_nguon",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kich_thuoc": {
+          "name": "kich_thuoc",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "so_trang": {
+          "name": "so_trang",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "file_pdf_dao_id_dao_id_fk": {
+          "name": "file_pdf_dao_id_dao_id_fk",
+          "tableFrom": "file_pdf",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.giao_dich_sao": {
+      "name": "giao_dich_sao",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "so": {
+          "name": "so",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "khoa": {
+          "name": "khoa",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ly_do": {
+          "name": "ly_do",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "sao_khong_trung": {
+          "name": "sao_khong_trung",
+          "columns": [
+            {
+              "expression": "hoc_sinh_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "khoa",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "giao_dich_sao_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "giao_dich_sao_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "giao_dich_sao",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.giao_vien": {
+      "name": "giao_vien",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "mat_khau_hash": {
+          "name": "mat_khau_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "giao_vien_email_unique": {
+          "name": "giao_vien_email_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "email"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.hoc_sinh": {
+      "name": "hoc_sinh",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "lop_id": {
+          "name": "lop_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "avatar": {
+          "name": "avatar",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'bip'"
+        },
+        "pin_hash": {
+          "name": "pin_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "hoc_sinh_lop_ten": {
+          "name": "hoc_sinh_lop_ten",
+          "columns": [
+            {
+              "expression": "lop_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "ten",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "hoc_sinh_lop_id_lop_id_fk": {
+          "name": "hoc_sinh_lop_id_lop_id_fk",
+          "tableFrom": "hoc_sinh",
+          "tableTo": "lop",
+          "columnsFrom": [
+            "lop_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.hop_on_lai": {
+      "name": "hop_on_lai",
+      "schema": "",
+      "columns": {
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "cau_hoi_id": {
+          "name": "cau_hoi_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "moc": {
+          "name": "moc",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "den_han": {
+          "name": "den_han",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "hop_on_lai_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "hop_on_lai_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "hop_on_lai",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "hop_on_lai_cau_hoi_id_cau_hoi_id_fk": {
+          "name": "hop_on_lai_cau_hoi_id_cau_hoi_id_fk",
+          "tableFrom": "hop_on_lai",
+          "tableTo": "cau_hoi",
+          "columnsFrom": [
+            "cau_hoi_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "hop_on_lai_hoc_sinh_id_cau_hoi_id_pk": {
+          "name": "hop_on_lai_hoc_sinh_id_cau_hoi_id_pk",
+          "columns": [
+            "hoc_sinh_id",
+            "cau_hoi_id"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.huy_hieu": {
+      "name": "huy_hieu",
+      "schema": "",
+      "columns": {
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ma": {
+          "name": "ma",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "huy_hieu_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "huy_hieu_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "huy_hieu",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "huy_hieu_hoc_sinh_id_ma_pk": {
+          "name": "huy_hieu_hoc_sinh_id_ma_pk",
+          "columns": [
+            "hoc_sinh_id",
+            "ma"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.lop": {
+      "name": "lop",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "giao_vien_id": {
+          "name": "giao_vien_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "ma": {
+          "name": "ma",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "level_mo": {
+          "name": "level_mo",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[1]'::jsonb"
+        },
+        "khoa_tuan_tu": {
+          "name": "khoa_tuan_tu",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "dao_tat": {
+          "name": "dao_tat",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "test_tat": {
+          "name": "test_tat",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "lop_giao_vien_id_giao_vien_id_fk": {
+          "name": "lop_giao_vien_id_giao_vien_id_fk",
+          "tableFrom": "lop",
+          "tableTo": "giao_vien",
+          "columnsFrom": [
+            "giao_vien_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "lop_ma_unique": {
+          "name": "lop_ma_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "ma"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.luot_lam": {
+      "name": "luot_lam",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "loai": {
+          "name": "loai",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bai_hoc_id": {
+          "name": "bai_hoc_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "bat_dau": {
+          "name": "bat_dau",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "het_gio": {
+          "name": "het_gio",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nop_luc": {
+          "name": "nop_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "so_dung": {
+          "name": "so_dung",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tong": {
+          "name": "tong",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "thuong": {
+          "name": "thuong",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "luot_hoc_sinh": {
+          "name": "luot_hoc_sinh",
+          "columns": [
+            {
+              "expression": "hoc_sinh_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "dao_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "luot_lam_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "luot_lam_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "luot_lam",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "luot_lam_dao_id_dao_id_fk": {
+          "name": "luot_lam_dao_id_dao_id_fk",
+          "tableFrom": "luot_lam",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "luot_lam_bai_hoc_id_bai_hoc_id_fk": {
+          "name": "luot_lam_bai_hoc_id_bai_hoc_id_fk",
+          "tableFrom": "luot_lam",
+          "tableTo": "bai_hoc",
+          "columnsFrom": [
+            "bai_hoc_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.nhan_vat": {
+      "name": "nhan_vat",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "ten": {
+          "name": "ten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "loi_thoai": {
+          "name": "loi_thoai",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "anh": {
+          "name": "anh",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.nhap_sai": {
+      "name": "nhap_sai",
+      "schema": "",
+      "columns": {
+        "khoa": {
+          "name": "khoa",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "so_lan": {
+          "name": "so_lan",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bat_dau": {
+          "name": "bat_dau",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.phien": {
+      "name": "phien",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "vai_tro": {
+          "name": "vai_tro",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nguoi_id": {
+          "name": "nguoi_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "het_han": {
+          "name": "het_han",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "phien_nguoi": {
+          "name": "phien_nguoi",
+          "columns": [
+            {
+              "expression": "nguoi_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.phieu": {
+      "name": "phieu",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "noi_dung": {
+          "name": "noi_dung",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "trang_thai": {
+          "name": "trang_thai",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'nhap'"
+        },
+        "an": {
+          "name": "an",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "sua_tren_web": {
+          "name": "sua_tren_web",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "hash": {
+          "name": "hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "sua_luc": {
+          "name": "sua_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "phieu_dao_id_dao_id_fk": {
+          "name": "phieu_dao_id_dao_id_fk",
+          "tableFrom": "phieu",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.sticker": {
+      "name": "sticker",
+      "schema": "",
+      "columns": {
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nhan_vat": {
+          "name": "nhan_vat",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tao_luc": {
+          "name": "tao_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "sticker_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "sticker_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "sticker",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "sticker_hoc_sinh_id_nhan_vat_pk": {
+          "name": "sticker_hoc_sinh_id_nhan_vat_pk",
+          "columns": [
+            "hoc_sinh_id",
+            "nhan_vat"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.the": {
+      "name": "the",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "bai_hoc_id": {
+          "name": "bai_hoc_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "thu_tu": {
+          "name": "thu_tu",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "noi_dung": {
+          "name": "noi_dung",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "the_bai": {
+          "name": "the_bai",
+          "columns": [
+            {
+              "expression": "bai_hoc_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "the_bai_hoc_id_bai_hoc_id_fk": {
+          "name": "the_bai_hoc_id_bai_hoc_id_fk",
+          "tableFrom": "the",
+          "tableTo": "bai_hoc",
+          "columnsFrom": [
+            "bai_hoc_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.tien_do_bai": {
+      "name": "tien_do_bai",
+      "schema": "",
+      "columns": {
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bai_hoc_id": {
+          "name": "bai_hoc_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "xem_xong_luc": {
+          "name": "xem_xong_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "luyen_xong_luc": {
+          "name": "luyen_xong_luc",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "tien_do_bai_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "tien_do_bai_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "tien_do_bai",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "tien_do_bai_bai_hoc_id_bai_hoc_id_fk": {
+          "name": "tien_do_bai_bai_hoc_id_bai_hoc_id_fk",
+          "tableFrom": "tien_do_bai",
+          "tableTo": "bai_hoc",
+          "columnsFrom": [
+            "bai_hoc_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "tien_do_bai_hoc_sinh_id_bai_hoc_id_pk": {
+          "name": "tien_do_bai_hoc_sinh_id_bai_hoc_id_pk",
+          "columns": [
+            "hoc_sinh_id",
+            "bai_hoc_id"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.tien_do_dao": {
+      "name": "tien_do_dao",
+      "schema": "",
+      "columns": {
+        "hoc_sinh_id": {
+          "name": "hoc_sinh_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "dao_id": {
+          "name": "dao_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "phan_tram_cao_nhat": {
+          "name": "phan_tram_cao_nhat",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "tien_do_dao_hoc_sinh_id_hoc_sinh_id_fk": {
+          "name": "tien_do_dao_hoc_sinh_id_hoc_sinh_id_fk",
+          "tableFrom": "tien_do_dao",
+          "tableTo": "hoc_sinh",
+          "columnsFrom": [
+            "hoc_sinh_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "tien_do_dao_dao_id_dao_id_fk": {
+          "name": "tien_do_dao_dao_id_dao_id_fk",
+          "tableFrom": "tien_do_dao",
+          "tableTo": "dao",
+          "columnsFrom": [
+            "dao_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "tien_do_dao_hoc_sinh_id_dao_id_pk": {
+          "name": "tien_do_dao_hoc_sinh_id_dao_id_pk",
+          "columns": [
+            "hoc_sinh_id",
+            "dao_id"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

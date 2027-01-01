@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+/data/
+/storage/
+/.tmp/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.claude/settings.local.json

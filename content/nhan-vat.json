@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bip", "ten": "Bíp", "loai": "mèo robot", "dao": "Trang chủ và Đảo 1", "net": "Ăng-ten phát sáng, bụng là màn hình nhỏ",
+    "giong": { "cao": 1.5, "nhanh": 1.05 },
+    "loiThoai": {
+      "chao": ["Bíp bíp! Chào bạn, mình là Bíp!", "Bíp đã sạc đầy pin, cùng học nào!", "Tín hiệu vui vẻ: bạn đã đến!", "Bíp bíp! Hôm nay khám phá gì đây?", "Khởi động xong! Mình đi thôi!"],
+      "goi-y": ["Bíp đang dò gợi ý… đây rồi!", "Ăng-ten của mình vừa sáng lên này!", "Bíp bíp! Đọc kỹ câu hỏi lần nữa nhé.", "Thử loại bớt đáp án chưa hợp lý xem!", "Mình cùng quét lại từng chi tiết nào!"],
+      "vui": ["Bíp bíp hoan hô! Chính xác!", "Màn hình bụng mình hiện trái tim rồi!", "Kết quả: siêu đỉnh!", "Ăng-ten mình sáng rực vì bạn!", "Tuyệt! Thêm một điểm năng lượng!"],
+      "dong-vien": ["Không sao, Bíp cũng hay phải khởi động lại!", "Thử lại nhé, mình tin bạn!", "Mỗi lần thử là một lần nâng cấp!", "Bíp vẫn ở đây với bạn nè!", "Gần được rồi, thêm chút nữa thôi!"]
+    },
+    "anh": { "chao": "/nhan-vat/bip-chao.svg", "goi-y": "/nhan-vat/bip-goi-y.svg", "vui": "/nhan-vat/bip-vui.svg", "dong-vien": "/nhan-vat/bip-dong-vien.svg" }
+  },
+  {
+    "id": "bo", "ten": "Bơ", "loai": "capybara", "dao": "Đảo 2", "net": "Điềm tĩnh, đội quả bơ, đeo nơ",
+    "giong": { "cao": 0.8, "nhanh": 0.85 },
+    "loiThoai": {
+      "chao": ["Chào bạn… mình là Bơ. Cứ thong thả nhé.", "Hôm nay trời đẹp, mình học từ từ thôi.", "Ngồi xuống đây, có chỗ cho bạn nè.", "Bơ chào bạn. Hít thở nào, rồi bắt đầu.", "Gặp bạn là Bơ thấy vui rồi."],
+      "goi-y": ["Từ từ thôi… nhìn kỹ lại câu này nhé.", "Bơ nghĩ chậm, nhưng nghĩ chắc.", "Thử đọc thật chậm một lần nữa xem.", "Bình tĩnh, gợi ý ở ngay đây.", "Nếu là bạn bè, em sẽ làm thế nào?"],
+      "vui": ["Ồ… hay lắm!", "Bơ vui đến mức suýt rơi quả bơ!", "Nhẹ nhàng mà chính xác ghê.", "Giỏi quá, mình nghỉ uống nước nhé.", "Đúng rồi. Thật là dễ chịu."],
+      "dong-vien": ["Không sao đâu, mọi chuyện đều ổn.", "Sai một chút cũng chẳng sao cả.", "Hít vào… thở ra… mình thử lại.", "Bơ ngồi cạnh bạn, không cần vội.", "Chậm mà vẫn tiến là được rồi."]
+    },
+    "anh": { "chao": "/nhan-vat/bo-chao.svg", "goi-y": "/nhan-vat/bo-goi-y.svg", "vui": "/nhan-vat/bo-vui.svg", "dong-vien": "/nhan-vat/bo-dong-vien.svg" }
+  },
+  {
+    "id": "soi", "ten": "Soi", "loai": "cú mèo", "dao": "Đảo 3", "net": "Cầm kính lúp, áo thám tử",
+    "giong": { "cao": 1.0, "nhanh": 0.95 },
+    "loiThoai": {
+      "chao": ["Thám tử Soi xin chào cộng sự!", "Cú cú! Có vụ án kiến thức mới đây!", "Kính lúp sẵn sàng, ta đi thôi!", "Cộng sự đến đúng lúc lắm!", "Hôm nay ta cùng tìm manh mối nhé!"],
+      "goi-y": ["Ta tìm thấy một manh mối!", "Soi kỹ từng từ trong đề nhé, cộng sự.", "Chi tiết nhỏ thường rất quan trọng.", "Manh mối nằm ngay trước mắt đó!", "Loại dần từng nghi vấn nào!"],
+      "vui": ["Phá án thành công!", "Cú cú! Suy luận tuyệt vời!", "Cộng sự tinh mắt quá!", "Không gì qua mắt được bạn!", "Vụ này khép lại thật đẹp!"],
+      "dong-vien": ["Thám tử giỏi cũng cần thêm manh mối.", "Ta xem lại hiện trường nhé!", "Chưa xong đâu, mình điều tra tiếp!", "Mỗi lần thử là thêm một manh mối.", "Ta tin vào cộng sự của mình!"]
+    },
+    "anh": { "chao": "/nhan-vat/soi-chao.svg", "goi-y": "/nhan-vat/soi-goi-y.svg", "vui": "/nhan-vat/soi-vui.svg", "dong-vien": "/nhan-vat/soi-dong-vien.svg" }
+  },
+  {
+    "id": "muc", "ten": "Mực", "loai": "bạch tuộc", "dao": "Đảo 4", "net": "Mỗi tay một cây bút, cọ",
+    "giong": { "cao": 1.3, "nhanh": 1.15 },
+    "loiThoai": {
+      "chao": ["Chào họa sĩ nhí! Mình là Mực!", "Nhiều tay thế này, vẽ gì cũng xong!", "Bảng màu xong rồi, bắt đầu thôi!", "Hôm nay mình sáng tạo gì nhỉ?", "Mực vẫy chào bạn bằng cả tám tay!"],
+      "goi-y": ["Mực phác cho bạn một nét gợi ý nhé!", "Tưởng tượng thành bức tranh xem nào!", "Thử nhìn từ một góc khác nhé!", "Thêm chút màu sắc vào suy nghĩ nào!", "Nét vẽ này dẫn tới đâu nhỉ?"],
+      "vui": ["Kiệt tác! Đúng là kiệt tác!", "Mực vỗ tay bằng tám tay luôn!", "Rực rỡ như cầu vồng!", "Đẹp như tranh, đúng như ý!", "Ôi, mình phải vẽ lại khoảnh khắc này!"],
+      "dong-vien": ["Tranh đẹp nào cũng có nét nháp.", "Tẩy đi vẽ lại, chuyện nhỏ!", "Mực cho bạn mượn một tay nhé!", "Thêm một nét nữa là đẹp thôi!", "Họa sĩ nào cũng từng vẽ lại mà!"]
+    },
+    "anh": { "chao": "/nhan-vat/muc-chao.svg", "goi-y": "/nhan-vat/muc-goi-y.svg", "vui": "/nhan-vat/muc-vui.svg", "dong-vien": "/nhan-vat/muc-dong-vien.svg" }
+  },
+  {
+    "id": "liu-lo", "ten": "Líu Lo", "loai": "vẹt", "dao": "Đảo 5", "net": "Đeo túi thư",
+    "giong": { "cao": 1.7, "nhanh": 1.2 },
+    "loiThoai": {
+      "chao": ["Líu lo líu lo! Có thư cho bạn nè!", "Xin chào, xin chào! Nhắc lại: xin chào!", "Líu Lo bay tới đây, bạn khỏe không?", "Tin nóng: hôm nay học rất vui!", "Mở túi thư xem có gì nào!"],
+      "goi-y": ["Líu lo! Có thư gợi ý vừa đến!", "Nghe mình nhắc lại đề bài nhé!", "Thử nói câu hỏi thành lời xem!", "Trong thư có viết một mẹo nhỏ đó!", "Hỏi lại mình: đề đang hỏi gì nhỉ?"],
+      "vui": ["Líu lo! Đúng rồi, đúng rồi!", "Để mình báo tin vui khắp đảo!", "Thư khen dành cho bạn đây!", "Hay quá, hay quá, hay quá!", "Líu Lo hát mừng bạn nè!"],
+      "dong-vien": ["Thư này chưa đến, mình gửi lại nhé!", "Líu lo… không sao, không sao!", "Bay lạc một chút rồi sẽ tới thôi!", "Mình cổ vũ bạn: cố lên, cố lên!", "Thử lại nào, Líu Lo hát cho nghe!"]
+    },
+    "anh": { "chao": "/nhan-vat/liu-lo-chao.svg", "goi-y": "/nhan-vat/liu-lo-goi-y.svg", "vui": "/nhan-vat/liu-lo-vui.svg", "dong-vien": "/nhan-vat/liu-lo-dong-vien.svg" }
+  },
+  {
+    "id": "mat", "ten": "Mật", "loai": "ong", "dao": "Đảo 6", "net": "Ôm miếng ghép hình",
+    "giong": { "cao": 1.6, "nhanh": 1.1 },
+    "loiThoai": {
+      "chao": ["Vo ve! Đội mình đủ người rồi!", "Mật chào bạn, mình chung đội nhé!", "Vo ve, cùng ghép kiến thức nào!", "Có bạn là đội mình mạnh hơn!", "Mật mang miếng ghép đầu tiên đây!"],
+      "goi-y": ["Mật tặng bạn một miếng ghép gợi ý!", "Ghép từng phần nhỏ trước nhé!", "Mình cùng nghĩ, hai cái đầu hơn một!", "Miếng nào khớp nhất nhỉ?", "Vo ve, để ý các từ quan trọng nha!"],
+      "vui": ["Khớp rồi! Vo ve vo ve!", "Đội mình giỏi quá đi!", "Ngọt như mật luôn!", "Đập tay nào, đồng đội!", "Bức tranh sắp hoàn thành rồi!"],
+      "dong-vien": ["Miếng này chưa khớp, đổi miếng khác nhé!", "Cả đội luôn ở bên bạn!", "Ong cũng bay nhiều vòng mới gặp hoa.", "Mình giúp nhau là làm được!", "Vo ve, thử thêm lần nữa nào!"]
+    },
+    "anh": { "chao": "/nhan-vat/mat-chao.svg", "goi-y": "/nhan-vat/mat-goi-y.svg", "vui": "/nhan-vat/mat-vui.svg", "dong-vien": "/nhan-vat/mat-dong-vien.svg" }
+  },
+  {
+    "id": "khien", "ten": "Khiên", "loai": "rùa", "dao": "Đảo 7", "net": "Mai là chiếc khiên có ổ khóa",
+    "giong": { "cao": 0.9, "nhanh": 0.9 },
+    "loiThoai": {
+      "chao": ["Hiệp sĩ Khiên xin chào bạn!", "Có Khiên ở đây, bạn yên tâm nhé!", "Cùng bảo vệ hòn đảo này nào!", "Khiên đã sẵn sàng, còn bạn thì sao?", "Chào mừng bạn đến Đảo An toàn!"],
+      "goi-y": ["Hiệp sĩ luôn quan sát trước khi bước.", "Dừng lại một chút, nghĩ xem nào!", "Khiên mách nhỏ bạn điều này nhé!", "Cách nào giữ an toàn nhất nhỉ?", "Nếu thấy lạ, mình cẩn thận hơn nhé!"],
+      "vui": ["Phòng thủ tuyệt vời!", "Bạn là hiệp sĩ an toàn thật sự!", "Chiếc khiên của mình sáng lên rồi!", "Vững như mai rùa!", "Hòn đảo an toàn hơn nhờ có bạn!"],
+      "dong-vien": ["Chậm mà chắc, mình thử lại nhé!", "Khiên che cho bạn, đừng lo!", "Hiệp sĩ nào cũng cần luyện tập.", "Không sao, mình học thêm được một điều!", "Từng bước nhỏ, ta sẽ tới nơi!"]
+    },
+    "anh": { "chao": "/nhan-vat/khien-chao.svg", "goi-y": "/nhan-vat/khien-goi-y.svg", "vui": "/nhan-vat/khien-vui.svg", "dong-vien": "/nhan-vat/khien-dong-vien.svg" }
+  },
+  {
+    "id": "bong", "ten": "Bông", "loai": "kỳ giông axolotl", "dao": "Đảo Thi thử", "net": "Băng đô \"Cố lên!\"",
+    "giong": { "cao": 1.4, "nhanh": 1.0 },
+    "loiThoai": {
+      "chao": ["Cố lên! Mình là Bông đây!", "Băng đô buộc chặt, sẵn sàng rồi!", "Bông cổ vũ bạn hết mình luôn!", "Hôm nay mình cùng về đích nhé!", "Khởi động tay chân nào, một, hai!"],
+      "goi-y": ["Huấn luyện viên Bông có mẹo đây!", "Câu dễ làm trước, câu khó để sau!", "Nhớ lại lúc mình luyện tập nhé!", "Đọc hết các đáp án rồi hãy chọn!", "Giữ nhịp thở đều nào, rồi nghĩ tiếp!"],
+      "vui": ["Yeah! Về đích rồi!", "Huy chương vàng cho bạn!", "Bông nhảy múa ăn mừng đây!", "Nỗ lực của bạn tuyệt vời quá!", "Cả khán đài đang vỗ tay kìa!"],
+      "dong-vien": ["Cố lên! Mình chưa bỏ cuộc đâu!", "Vận động viên nào cũng tập nhiều lần.", "Lần sau mình sẽ tiến xa hơn!", "Bông tự hào vì bạn đã cố gắng!", "Nghỉ một chút rồi chạy tiếp nhé!"]
+    },
+    "anh": { "chao": "/nhan-vat/bong-chao.svg", "goi-y": "/nhan-vat/bong-goi-y.svg", "vui": "/nhan-vat/bong-vui.svg", "dong-vien": "/nhan-vat/bong-dong-vien.svg" }
+  }
+]

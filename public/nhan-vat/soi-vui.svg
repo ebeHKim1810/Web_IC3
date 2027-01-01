@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 240 266"><style>
+.nhun{animation:nhun 2.6s ease-in-out infinite}
+.nhay{animation:nhay .8s ease-in-out infinite}
+.chop{transform-box:fill-box;transform-origin:center;animation:chop 4s infinite}
+.vay{transform-box:view-box;transform-origin:166px 184px;animation:vay 1s ease-in-out infinite}
+.sang{animation:sang 1.6s ease-in-out infinite}
+.dap{transform-box:fill-box;transform-origin:center;animation:dap 1.1s ease-in-out infinite}
+.vo{transform-box:fill-box;transform-origin:center;animation:vo .35s ease-in-out infinite}
+@keyframes nhun{50%{transform:translateY(-4px)}}
+@keyframes nhay{50%{transform:translateY(-10px)}}
+@keyframes chop{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes vay{50%{transform:rotate(-16deg)}}
+@keyframes sang{50%{opacity:.35}}
+@keyframes dap{50%{transform:scale(1.18)}}
+@keyframes vo{50%{transform:scaleX(.8)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><ellipse cx="120" cy="252" rx="62" ry="7" fill="#5a4668" opacity=".13"/><g class="nhay"><path d="M100 240l-8 8M100 240v10M100 240l8 8M140 240l-8 8M140 240v10M140 240l8 8" stroke="#f0a24a" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="120" cy="198" rx="46" ry="42" fill="#cdb8ee" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 190Q78 158 120 158T164 190Q168 226 150 236L120 200L90 236Q72 226 76 190Z" fill="#e3c08f" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M120 200L98 164M120 200L142 164" stroke="#5a4668" stroke-width="4" stroke-linecap="round"/><circle cx="96" cy="206" r="3.5" fill="#5a4668"/><circle cx="144" cy="206" r="3.5" fill="#5a4668"/>
+      <path d="M80 184Q46 178 32 146" fill="none" stroke="#5a4668" stroke-width="28" stroke-linecap="round"/><path d="M80 184Q46 178 32 146" fill="none" stroke="#e3c08f" stroke-width="19" stroke-linecap="round"/><g class=""><g transform="translate(208 146)"><path d="M0 4L4 -20" stroke="#5a4668" stroke-width="10" stroke-linecap="round"/><circle cx="8" cy="-38" r="19" fill="#dff3ff" fill-opacity=".85" stroke="#5a4668" stroke-width="6"/><path d="M-1 -42q3-8 10-9" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g><path d="M160 184Q194 178 208 146" fill="none" stroke="#5a4668" stroke-width="28" stroke-linecap="round"/><path d="M160 184Q194 178 208 146" fill="none" stroke="#e3c08f" stroke-width="19" stroke-linecap="round"/></g>
+      <path d="M52 84L46 26Q76 32 92 48ZM188 84L194 26Q164 32 148 48Z" fill="#cdb8ee" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="120" cy="100" rx="74" ry="62" fill="#cdb8ee" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="90" cy="100" r="31" fill="#fff8e6" stroke="#5a4668" stroke-width="4"/><circle cx="150" cy="100" r="31" fill="#fff8e6" stroke="#5a4668" stroke-width="4"/>
+      <path d="M79 104q11 -15 22 0" fill="none" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M139 104q11 -15 22 0" fill="none" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="74" cy="118" rx="12" ry="8" fill="#ff9db8" opacity=".75"/><ellipse cx="166" cy="118" rx="12" ry="8" fill="#ff9db8" opacity=".75"/><path d="M110 114h20l-10 22z" fill="#ffc36b" stroke="#5a4668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M108 56q12 8 24 0" fill="none" stroke="#a98fd6" stroke-width="5" stroke-linecap="round"/></g><path class="dap" d="M26.0 70.0L29.9 78.6L39.3 79.7L32.4 86.1L34.2 95.3L26.0 90.7L17.8 95.3L19.6 86.1L12.7 79.7L22.1 78.6Z" fill="#ffd95a" stroke="#5a4668" stroke-width="3.5" stroke-linejoin="round"/><path class="dap" d="M216.0 62.0L220.5 71.8L231.2 73.1L223.3 80.4L225.4 90.9L216.0 85.7L206.6 90.9L208.7 80.4L200.8 73.1L211.5 71.8Z" fill="#ffd95a" stroke="#5a4668" stroke-width="3.5" stroke-linejoin="round"/><path class="dap" d="M204.0 21.0L206.5 26.5L212.6 27.2L208.1 31.3L209.3 37.3L204.0 34.3L198.7 37.3L199.9 31.3L195.4 27.2L201.5 26.5Z" fill="#b8ecd6" stroke="#5a4668" stroke-width="3.5" stroke-linejoin="round"/><path class="dap" d="M38.0 27.0L40.5 32.5L46.6 33.2L42.1 37.3L43.3 43.3L38.0 40.3L32.7 43.3L33.9 37.3L29.4 33.2L35.5 32.5Z" fill="#f9a8c4" stroke="#5a4668" stroke-width="3.5" stroke-linejoin="round"/></svg>

@@ -1,0 +1,9 @@
+[
+  { "so": 1, "ten": "Công nghệ cơ bản", "nhanVat": "bip", "moTa": "Máy tính, thiết bị và mạng" },
+  { "so": 2, "ten": "Công dân số", "nhanVat": "bo", "moTa": "Cư xử đẹp trên mạng" },
+  { "so": 3, "ten": "Quản lý thông tin", "nhanVat": "soi", "moTa": "Tìm kiếm và chọn lọc" },
+  { "so": 4, "ten": "Tạo nội dung", "nhanVat": "muc", "moTa": "Văn bản, hình ảnh, trình chiếu" },
+  { "so": 5, "ten": "Giao tiếp", "nhanVat": "liu-lo", "moTa": "Email, tin nhắn, gọi video" },
+  { "so": 6, "ten": "Cộng tác", "nhanVat": "mat", "moTa": "Cùng nhau làm việc nhóm" },
+  { "so": 7, "ten": "An toàn và bảo mật", "nhanVat": "khien", "moTa": "Bảo vệ mình và thiết bị" }
+]

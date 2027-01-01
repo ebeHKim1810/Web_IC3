@@ -1,0 +1,2257 @@
+{
+  "level": 1,
+  "so": 7,
+  "bai": [
+    {
+      "id": "l1-d7-b1",
+      "ten": "Virus, thư rác và lừa đảo",
+      "hinh": "virus-may-tinh",
+      "ghiNho": [
+        "Không mở tệp và liên kết từ người lạ.",
+        "Thư rác: đừng trả lời, hãy xóa.",
+        "Ai hỏi mật khẩu đều đáng ngờ. Hãy kể với bố mẹ hoặc thầy cô."
+      ],
+      "tuKhoa": [
+        {
+          "tu": "Virus máy tính",
+          "nghia": "Chương trình xấu làm hại máy và dữ liệu."
+        },
+        {
+          "tu": "Thư rác (spam)",
+          "nghia": "Thư gửi hàng loạt mà em không đăng ký nhận."
+        },
+        {
+          "tu": "Lừa đảo (phishing)",
+          "nghia": "Giả danh người khác để lấy thông tin của em."
+        }
+      ],
+      "the": [
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Virus máy tính là gì?",
+          "hinh": "virus-may-tinh",
+          "alt": "Con virus hoạt hình màu xanh đang bám vào máy tính",
+          "chu": "Virus máy tính là chương trình xấu. Nó có thể làm hỏng tệp hoặc lấy trộm thông tin."
+        },
+        {
+          "loai": "cham",
+          "tieuDe": "Virus vào máy bằng đường nào?",
+          "hinh": "duong-virus",
+          "alt": "Máy tính ở giữa, ba đường dẫn tới từ thư điện tử, trang web và USB",
+          "chu": "Chạm vào từng dấu cộng để khám phá nhé!",
+          "diem": [
+            {
+              "nhan": "Tệp đính kèm lạ",
+              "x": 17,
+              "y": 46,
+              "chu": "Tệp gửi từ người lạ có thể giấu virus bên trong."
+            },
+            {
+              "nhan": "Trang tải lạ",
+              "x": 83,
+              "y": 46,
+              "chu": "Phần mềm ở trang web lạ có thể kèm virus."
+            },
+            {
+              "nhan": "USB không rõ nguồn",
+              "x": 67,
+              "y": 84,
+              "chu": "USB nhặt được có thể chứa virus. Đừng cắm vào máy."
+            }
+          ]
+        },
+        {
+          "loai": "lat",
+          "tieuDe": "Đố em!",
+          "hinh": "thu-rac",
+          "alt": "Hộp thư đầy ắp thư quảng cáo",
+          "truoc": "Hộp thư có rất nhiều quảng cáo em không đăng ký. Đó là thư gì?",
+          "sau": "Đó là thư rác (spam). Em đừng bấm liên kết, hãy xóa thư đi."
+        },
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Lừa đảo trên mạng",
+          "hinh": "lua-dao",
+          "alt": "Một con sói đeo mặt nạ cừu trong màn hình tin nhắn",
+          "chu": "Kẻ lừa đảo giả làm người quen hoặc công ty. Họ muốn lấy mật khẩu hay thông tin của em."
+        },
+        {
+          "loai": "so-sanh",
+          "tieuDe": "Tin nhắn nào đáng ngờ?",
+          "trai": {
+            "ten": "Thường an toàn",
+            "y": [
+              "Người gửi là người em quen thật",
+              "Nội dung đúng việc đang làm",
+              "Không hỏi thông tin bí mật"
+            ]
+          },
+          "phai": {
+            "ten": "Đáng ngờ",
+            "y": [
+              "Người gửi lạ",
+              "Giục em bấm ngay",
+              "Hỏi mật khẩu hoặc mã số"
+            ]
+          }
+        },
+        {
+          "loai": "tinh-huong",
+          "tieuDe": "Em sẽ làm gì?",
+          "hinh": "trung-thuong",
+          "alt": "Điện thoại hiện tin nhắn có hộp quà lớn",
+          "chu": "Tin nhắn lạ báo em trúng điện thoại mới. Họ đòi mật khẩu để trao quà.",
+          "luaChon": [
+            {
+              "chu": "Gửi mật khẩu để nhận quà",
+              "tot": false,
+              "phanHoi": "Khoan đã! Quà thật không bao giờ cần mật khẩu của em."
+            },
+            {
+              "chu": "Không trả lời, kể với bố mẹ",
+              "tot": true,
+              "phanHoi": "Tuyệt vời! Dừng lại và kể với người lớn là cách an toàn nhất."
+            },
+            {
+              "chu": "Chuyển tin cho bạn cùng nhận",
+              "tot": false,
+              "phanHoi": "Chưa ổn rồi. Bạn em cũng có thể bị lừa theo đó."
+            }
+          ]
+        }
+      ],
+      "luyenTap": [
+        {
+          "id": "l1-d7-b1-c1",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 1,
+          "de": "Virus máy tính là gì?",
+          "goiY": "Nó không phải sinh vật, mà là thứ chạy bên trong máy.",
+          "giaiThich": "Virus máy tính là chương trình xấu. Nó có thể làm hỏng tệp hoặc lấy thông tin.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Vi khuẩn sống trong bàn phím"
+            },
+            {
+              "chu": "Chương trình gây hại cho máy"
+            },
+            {
+              "chu": "Bộ phận giúp máy chạy nhanh"
+            },
+            {
+              "chu": "Trò chơi có sẵn trong máy"
+            }
+          ],
+          "dapAn": 1
+        },
+        {
+          "id": "l1-d7-b1-c2",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 1,
+          "de": "Mỗi câu sau đúng hay sai?",
+          "goiY": "Hãy nghĩ xem điều gì có thể ẩn sau thư của người lạ.",
+          "giaiThich": "Thư rác thường là quảng cáo. Liên kết và tệp từ người lạ có thể nguy hiểm, dù thư trông rất đẹp.",
+          "dang": "dung-sai",
+          "kieu": "dung-sai",
+          "nhanDinh": [
+            {
+              "chu": "Thư rác thường là quảng cáo em không đăng ký.",
+              "dung": true
+            },
+            {
+              "chu": "Thư có hình đẹp thì liên kết trong thư luôn an toàn.",
+              "dung": false
+            },
+            {
+              "chu": "Tệp đính kèm từ người lạ có thể chứa virus.",
+              "dung": true
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b1-c3",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 1,
+          "de": "Xếp mỗi việc vào đúng nhóm.",
+          "goiY": "Việc nào đưa thông tin hoặc máy của em cho người lạ?",
+          "giaiThich": "Nên xóa thư rác, hỏi người lớn và tải từ nguồn chính thức. Không đưa mật khẩu hay mở tệp lạ.",
+          "dang": "phan-loai",
+          "nhom": [
+            "Nên làm",
+            "Không nên làm"
+          ],
+          "the": [
+            {
+              "chu": "Xóa thư rác",
+              "nhom": 0
+            },
+            {
+              "chu": "Hỏi người lớn khi gặp thư lạ",
+              "nhom": 0
+            },
+            {
+              "chu": "Tải ứng dụng từ kho chính thức",
+              "nhom": 0
+            },
+            {
+              "chu": "Mở tệp đính kèm của người lạ",
+              "nhom": 1
+            },
+            {
+              "chu": "Gửi mật khẩu qua tin nhắn",
+              "nhom": 1
+            },
+            {
+              "chu": "Bấm vào ô báo trúng thưởng",
+              "nhom": 1
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b1-c4",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 2,
+          "de": "Nối mỗi từ với ý nghĩa của nó.",
+          "goiY": "Tìm từ khóa chung: “thư” đi với thư, “diệt” đi với chặn.",
+          "giaiThich": "Virus làm hại máy, phần mềm diệt virus chặn nó. Thư rác gửi hàng loạt, còn lừa đảo là giả danh.",
+          "dang": "noi-cap",
+          "cap": [
+            {
+              "trai": "Virus máy tính",
+              "phai": "Chương trình làm hại máy"
+            },
+            {
+              "trai": "Thư rác",
+              "phai": "Quảng cáo gửi hàng loạt"
+            },
+            {
+              "trai": "Lừa đảo",
+              "phai": "Giả danh để lấy thông tin"
+            },
+            {
+              "trai": "Phần mềm diệt virus",
+              "phai": "Công cụ chặn chương trình xấu"
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b1-c5",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 1,
+          "de": "Điền từ còn thiếu: Quảng cáo gửi hàng loạt mà em không đăng ký gọi là thư ___.",
+          "goiY": "Từ này cũng chỉ những thứ em bỏ vào thùng.",
+          "giaiThich": "Đó là thư rác, tiếng Anh gọi là spam. Em nên xóa và không bấm liên kết trong thư.",
+          "dang": "nhap",
+          "chapNhan": [
+            "rác",
+            "thư rác",
+            "rac",
+            "thu rac",
+            "spam"
+          ]
+        },
+        {
+          "id": "l1-d7-b1-c6",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 2,
+          "de": "Thư này đòi em đưa thông tin bí mật. Bấm vào dòng có lời đòi đó.",
+          "goiY": "Đọc từng dòng và tìm thứ em phải luôn giữ kín.",
+          "giaiThich": "Dòng “Hãy gửi mật khẩu” đòi thông tin bí mật. Công ty thật không hỏi mật khẩu qua thư.",
+          "dang": "bam-vung",
+          "hinh": "email-la",
+          "alt": "Một lá thư điện tử có người gửi, tiêu đề, lời chào và nội dung",
+          "vung": [
+            {
+              "nhan": "Người gửi: Quà Tặng 24h",
+              "x": 6,
+              "y": 13,
+              "w": 88,
+              "h": 13
+            },
+            {
+              "nhan": "Tiêu đề: Chúc mừng em!",
+              "x": 6,
+              "y": 29,
+              "w": 88,
+              "h": 13
+            },
+            {
+              "nhan": "Lời chào: Xin chào bạn nhỏ,",
+              "x": 6,
+              "y": 47,
+              "w": 88,
+              "h": 13
+            },
+            {
+              "nhan": "Nội dung: Hãy gửi mật khẩu để nhận quà.",
+              "x": 6,
+              "y": 63,
+              "w": 88,
+              "h": 13
+            },
+            {
+              "nhan": "Lời kết: Chúc một ngày vui!",
+              "x": 6,
+              "y": 79,
+              "w": 88,
+              "h": 13
+            }
+          ],
+          "dapAn": 3
+        },
+        {
+          "id": "l1-d7-b1-c7",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 2,
+          "de": "Dấu hiệu nào cho thấy tin nhắn có thể là lừa đảo? (Chọn 2 đáp án)",
+          "goiY": "Kẻ lừa đảo muốn em vội vàng và lộ điều bí mật.",
+          "giaiThich": "Hỏi mật khẩu và giục bấm liên kết ngay là hai dấu hiệu lừa đảo thường gặp.",
+          "dang": "chon-nhieu",
+          "luaChon": [
+            {
+              "chu": "Hỏi mật khẩu của em"
+            },
+            {
+              "chu": "Nhắc lịch học của lớp"
+            },
+            {
+              "chu": "Giục em bấm liên kết ngay"
+            },
+            {
+              "chu": "Chúc mừng sinh nhật em"
+            }
+          ],
+          "dapAn": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "l1-d7-b1-c8",
+          "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+          "doKho": 2,
+          "de": "Em nhận được thư lạ có liên kết. Xếp các việc theo thứ tự nên làm.",
+          "goiY": "Trước hết, hãy giữ tay thật yên.",
+          "giaiThich": "Dừng lại trước, kể với người lớn, rồi cùng người lớn xóa thư.",
+          "dang": "sap-xep",
+          "buoc": [
+            "Dừng lại, chưa bấm gì cả",
+            "Kể với bố mẹ hoặc thầy cô",
+            "Cùng người lớn xóa thư"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-b2",
+      "ten": "Mật khẩu mạnh",
+      "hinh": "chia-khoa",
+      "ghiNho": [
+        "Mật khẩu mạnh: dài, trộn chữ hoa, chữ thường, số và ký hiệu.",
+        "Không dùng tên hay ngày sinh làm mật khẩu.",
+        "Mỗi tài khoản một mật khẩu, và giữ bí mật."
+      ],
+      "tuKhoa": [
+        {
+          "tu": "Mật khẩu (password)",
+          "nghia": "Chuỗi ký tự bí mật để vào tài khoản."
+        },
+        {
+          "tu": "Ký tự",
+          "nghia": "Một chữ cái, chữ số hoặc ký hiệu."
+        },
+        {
+          "tu": "Ký hiệu",
+          "nghia": "Các dấu như #, &, !, ?"
+        }
+      ],
+      "the": [
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Mật khẩu là chìa khóa",
+          "hinh": "chia-khoa",
+          "alt": "Chiếc chìa khóa vàng bên cạnh ổ khóa hình trái tim",
+          "chu": "Mật khẩu giống như chìa khóa nhà em. Nó giữ cho người khác không vào được tài khoản."
+        },
+        {
+          "loai": "cham",
+          "tieuDe": "Mật khẩu mạnh có gì?",
+          "hinh": "mat-khau-manh",
+          "alt": "Bốn ô là bốn phần của một mật khẩu mẫu: chữ hoa, chữ thường, số và ký hiệu",
+          "chu": "Một mật khẩu mạnh có đủ bốn phần. Chạm để xem từng phần!",
+          "diem": [
+            {
+              "nhan": "Chữ hoa",
+              "x": 17,
+              "y": 74,
+              "chu": "Chữ in hoa, như A, B, M."
+            },
+            {
+              "nhan": "Chữ thường",
+              "x": 39,
+              "y": 74,
+              "chu": "Chữ viết thường, như a, b, m."
+            },
+            {
+              "nhan": "Chữ số",
+              "x": 61,
+              "y": 74,
+              "chu": "Các số từ 0 đến 9."
+            },
+            {
+              "nhan": "Ký hiệu",
+              "x": 83,
+              "y": 74,
+              "chu": "Các dấu như #, &, !, ?"
+            }
+          ]
+        },
+        {
+          "loai": "so-sanh",
+          "tieuDe": "Mạnh hay yếu?",
+          "trai": {
+            "ten": "Mật khẩu mạnh",
+            "y": [
+              "Dài từ 12 ký tự",
+              "Không có thông tin của em",
+              "Trộn chữ, số và ký hiệu"
+            ]
+          },
+          "phai": {
+            "ten": "Mật khẩu yếu",
+            "y": [
+              "Ngắn, như 123456",
+              "Có tên hoặc ngày sinh",
+              "Chỉ có một loại ký tự"
+            ]
+          }
+        },
+        {
+          "loai": "lat",
+          "tieuDe": "Đố em!",
+          "hinh": "nhieu-o-khoa",
+          "alt": "Một chiếc chìa khóa đứng trước ba ổ khóa khác nhau",
+          "truoc": "Có nên dùng một mật khẩu cho mọi tài khoản không?",
+          "sau": "Không nên! Nếu một nơi bị lộ, mọi tài khoản khác cũng gặp nguy hiểm."
+        },
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Giữ bí mật nhé!",
+          "hinh": "bi-mat",
+          "alt": "Cuốn sổ có ổ khóa và ngón tay đặt trước miệng",
+          "chu": "Đừng nói mật khẩu cho bạn bè hay người lạ. Nếu quên, em nhờ bố mẹ hoặc thầy cô giúp."
+        },
+        {
+          "loai": "tinh-huong",
+          "tieuDe": "Em sẽ làm gì?",
+          "hinh": "choi-ho",
+          "alt": "Hai bạn nhỏ trò chuyện, một bạn cầm máy chơi trò chơi",
+          "chu": "Bạn thân hỏi mật khẩu trò chơi để chơi hộ em.",
+          "luaChon": [
+            {
+              "chu": "Cho bạn vì là bạn thân",
+              "tot": false,
+              "phanHoi": "Bạn tốt cũng có thể vô tình làm lộ. Mật khẩu chỉ nên mình em biết."
+            },
+            {
+              "chu": "Từ chối nhẹ nhàng",
+              "tot": true,
+              "phanHoi": "Đúng rồi! Em có thể nói: “Mình cùng chơi nhé, mật khẩu thì mình giữ.”"
+            },
+            {
+              "chu": "Nhắn cho bạn rồi xóa tin",
+              "tot": false,
+              "phanHoi": "Chưa an toàn. Bạn đã đọc thì mật khẩu không còn bí mật nữa."
+            }
+          ]
+        }
+      ],
+      "luyenTap": [
+        {
+          "id": "l1-d7-b2-c1",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 2,
+          "de": "Mật khẩu nào mạnh nhất?",
+          "goiY": "Đếm xem mỗi mật khẩu có mấy loại ký tự.",
+          "giaiThich": "Ca7#Voi2&Bay trộn chữ hoa, chữ thường, số và ký hiệu nên khó đoán nhất.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "123456789012"
+            },
+            {
+              "chu": "matkhaucuaem"
+            },
+            {
+              "chu": "Ca7#Voi2&Bay"
+            },
+            {
+              "chu": "aaaaaaaaaaaa"
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b2-c2",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 1,
+          "de": "Một mật khẩu mạnh nên có những gì? (Chọn 3 đáp án)",
+          "goiY": "Bỏ đi những điều người quen có thể biết về em.",
+          "giaiThich": "Nên trộn chữ hoa, chữ thường, số và ký hiệu. Tên và ngày sinh rất dễ bị đoán.",
+          "dang": "chon-nhieu",
+          "luaChon": [
+            {
+              "chu": "Chữ hoa và chữ thường"
+            },
+            {
+              "chu": "Tên của em"
+            },
+            {
+              "chu": "Các chữ số"
+            },
+            {
+              "chu": "Ngày sinh của em"
+            },
+            {
+              "chu": "Ký hiệu như # hoặc &"
+            }
+          ],
+          "dapAn": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "l1-d7-b2-c3",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 1,
+          "de": "Em có nên làm những việc này không?",
+          "goiY": "Nghĩ xem ai có thể nhìn thấy mật khẩu của em.",
+          "giaiThich": "Nên dùng mật khẩu khác nhau và đổi khi nghi bị lộ. Không dán mật khẩu ở nơi ai cũng thấy.",
+          "dang": "dung-sai",
+          "kieu": "co-khong",
+          "nhanDinh": [
+            {
+              "chu": "Dùng mật khẩu khác nhau cho mỗi tài khoản.",
+              "dung": true
+            },
+            {
+              "chu": "Dán mật khẩu lên màn hình máy tính ở lớp.",
+              "dung": false
+            },
+            {
+              "chu": "Đổi mật khẩu khi nghi có người biết.",
+              "dung": true
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b2-c4",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 2,
+          "de": "Xếp mỗi mật khẩu vào đúng nhóm.",
+          "goiY": "Mật khẩu ngắn hoặc chỉ có một loại ký tự thì dễ đoán.",
+          "giaiThich": "Mật khẩu mạnh dài và trộn nhiều loại ký tự. Dãy số, từ đơn giản, tên và năm sinh đều yếu.",
+          "dang": "phan-loai",
+          "nhom": [
+            "Mật khẩu yếu",
+            "Mật khẩu mạnh"
+          ],
+          "the": [
+            {
+              "chu": "111111",
+              "nhom": 0
+            },
+            {
+              "chu": "conmeo",
+              "nhom": 0
+            },
+            {
+              "chu": "Minh2016",
+              "nhom": 0
+            },
+            {
+              "chu": "Sao9!Bien4?Xa",
+              "nhom": 1
+            },
+            {
+              "chu": "Mua3&Nang8#Dep",
+              "nhom": 1
+            },
+            {
+              "chu": "Do5*Xanh7%Tim",
+              "nhom": 1
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b2-c5",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 1,
+          "de": "Mật khẩu 123456 là mật khẩu mạnh hay yếu? Gõ 1 từ.",
+          "goiY": "Người lạ có dễ đoán ra dãy số này không?",
+          "giaiThich": "123456 là mật khẩu yếu vì ngắn và ai cũng đoán được.",
+          "dang": "nhap",
+          "chapNhan": [
+            "yếu",
+            "yeu",
+            "mật khẩu yếu"
+          ]
+        },
+        {
+          "id": "l1-d7-b2-c6",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 1,
+          "de": "Nối mỗi ký tự với tên loại của nó.",
+          "goiY": "So sánh kích thước và hình dáng từng ký tự.",
+          "giaiThich": "A là chữ hoa, b là chữ thường, 7 là chữ số, # là ký hiệu.",
+          "dang": "noi-cap",
+          "cap": [
+            {
+              "trai": "A",
+              "phai": "Chữ hoa"
+            },
+            {
+              "trai": "b",
+              "phai": "Chữ thường"
+            },
+            {
+              "trai": "7",
+              "phai": "Chữ số"
+            },
+            {
+              "trai": "#",
+              "phai": "Ký hiệu"
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b2-c7",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 2,
+          "de": "Bấm vào nút dùng để hiện hoặc ẩn mật khẩu.",
+          "goiY": "Hãy tìm biểu tượng nói về việc “nhìn thấy”.",
+          "giaiThich": "Nút hình con mắt giúp hiện hoặc ẩn mật khẩu. Nhớ nhìn quanh trước khi hiện nhé!",
+          "dang": "bam-vung",
+          "hinh": "o-mat-khau",
+          "alt": "Màn hình đăng nhập có các ô nhập và các nút",
+          "vung": [
+            {
+              "nhan": "Ô tên đăng nhập",
+              "x": 21,
+              "y": 31,
+              "w": 58,
+              "h": 15
+            },
+            {
+              "nhan": "Ô chứa các dấu chấm",
+              "x": 21,
+              "y": 52,
+              "w": 45,
+              "h": 15
+            },
+            {
+              "nhan": "Nút hình con mắt",
+              "x": 67,
+              "y": 52,
+              "w": 12,
+              "h": 15
+            },
+            {
+              "nhan": "Nút Đăng nhập",
+              "x": 31,
+              "y": 75,
+              "w": 38,
+              "h": 15
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b2-c8",
+          "kyNang": "Tạo và giữ mật khẩu",
+          "doKho": 2,
+          "de": "Em nghi có bạn đã biết mật khẩu của mình. Em nên làm gì trước tiên?",
+          "goiY": "Nếu chìa khóa bị người khác giữ, em sẽ thay ổ khóa.",
+          "giaiThich": "Đổi mật khẩu ngay thì mật khẩu cũ không còn dùng được nữa.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Chờ xem có gì xảy ra"
+            },
+            {
+              "chu": "Đổi ngay mật khẩu mới"
+            },
+            {
+              "chu": "Xóa hết các trò chơi"
+            },
+            {
+              "chu": "Tắt máy đến ngày mai"
+            }
+          ],
+          "dapAn": 1
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-b3",
+      "ten": "Khóa và cập nhật thiết bị",
+      "hinh": "man-hinh-khoa",
+      "ghiNho": [
+        "Khóa màn hình mỗi khi rời máy.",
+        "Cập nhật từ phần Cài đặt hoặc kho ứng dụng chính thức.",
+        "Thấy thông báo lạ giục bấm ngay: đóng lại và hỏi người lớn."
+      ],
+      "tuKhoa": [
+        {
+          "tu": "Khóa màn hình",
+          "nghia": "Chặn người khác mở máy khi em đi vắng."
+        },
+        {
+          "tu": "Mã PIN",
+          "nghia": "Dãy số bí mật để mở khóa máy."
+        },
+        {
+          "tu": "Cập nhật (update)",
+          "nghia": "Cài bản mới để vá lỗi và an toàn hơn."
+        }
+      ],
+      "the": [
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Khóa màn hình",
+          "hinh": "man-hinh-khoa",
+          "alt": "Máy tính bảng có hình ổ khóa trên màn hình",
+          "chu": "Hãy khóa màn hình mỗi khi em rời máy. Người khác sẽ không tự ý mở được."
+        },
+        {
+          "loai": "cham",
+          "tieuDe": "Các cách mở khóa",
+          "hinh": "cach-mo-khoa",
+          "alt": "Ba biểu tượng: bàn phím số, dấu vân tay và khuôn mặt",
+          "chu": "Chạm vào từng cách để tìm hiểu nhé!",
+          "diem": [
+            {
+              "nhan": "Mã PIN",
+              "x": 18,
+              "y": 82,
+              "chu": "Dãy số bí mật. Đừng chọn 0000 hay 1234."
+            },
+            {
+              "nhan": "Vân tay",
+              "x": 50,
+              "y": 82,
+              "chu": "Máy nhận ra ngón tay của em."
+            },
+            {
+              "nhan": "Khuôn mặt",
+              "x": 82,
+              "y": 82,
+              "chu": "Camera nhận ra gương mặt của em."
+            }
+          ]
+        },
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Cập nhật là gì?",
+          "hinh": "cap-nhat",
+          "alt": "Điện thoại có mũi tên vòng tròn và ngôi sao lấp lánh",
+          "chu": "Cập nhật (update) là cài bản mới cho máy hoặc ứng dụng. Bản mới thường vá lỗi và an toàn hơn."
+        },
+        {
+          "loai": "lat",
+          "tieuDe": "Đố em!",
+          "hinh": "hoi-cap-nhat",
+          "alt": "Máy tính bảng đang cắm sạc và hiện thông báo",
+          "truoc": "Máy báo có bản cập nhật mới. Em nên làm gì trước?",
+          "sau": "Hỏi bố mẹ, lưu bài và cắm sạc. Sau đó cập nhật trong phần Cài đặt."
+        },
+        {
+          "loai": "so-sanh",
+          "tieuDe": "Thông báo thật hay giả?",
+          "trai": {
+            "ten": "Cập nhật thật",
+            "y": [
+              "Nằm trong phần Cài đặt",
+              "Có ở kho ứng dụng chính thức",
+              "Cho em chọn lúc cài"
+            ]
+          },
+          "phai": {
+            "ten": "Cập nhật giả",
+            "y": [
+              "Bật ra từ trang web lạ",
+              "Dọa rằng máy sắp hỏng",
+              "Bắt tải tệp lạ ngay"
+            ]
+          }
+        },
+        {
+          "loai": "tinh-huong",
+          "tieuDe": "Em sẽ làm gì?",
+          "hinh": "roi-may",
+          "alt": "Bàn máy tính trong phòng học, chiếc ghế đang trống",
+          "chu": "Em đang dùng máy ở phòng Tin học và cần ra ngoài một lát.",
+          "luaChon": [
+            {
+              "chu": "Khóa màn hình rồi mới đi",
+              "tot": true,
+              "phanHoi": "Chuẩn luôn! Bài và tài khoản của em sẽ được giữ an toàn."
+            },
+            {
+              "chu": "Để nguyên máy đang mở",
+              "tot": false,
+              "phanHoi": "Người khác có thể xem hoặc sửa bài của em đó."
+            },
+            {
+              "chu": "Cho bạn dùng tài khoản của em",
+              "tot": false,
+              "phanHoi": "Chưa ổn. Mỗi bạn nên dùng tài khoản của riêng mình."
+            }
+          ]
+        }
+      ],
+      "luyenTap": [
+        {
+          "id": "l1-d7-b3-c1",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 1,
+          "de": "Vì sao nên khóa màn hình khi rời máy?",
+          "goiY": "Nghĩ xem ai có thể ngồi vào chỗ của em.",
+          "giaiThich": "Khóa màn hình giúp người khác không tự ý dùng máy hay xem thông tin của em.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Để máy tải phim nhanh hơn"
+            },
+            {
+              "chu": "Để màn hình sáng đẹp hơn"
+            },
+            {
+              "chu": "Để người khác không tự ý dùng"
+            },
+            {
+              "chu": "Để loa của máy kêu to hơn"
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b3-c2",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 2,
+          "de": "Xếp các bước cập nhật máy tính bảng theo đúng thứ tự.",
+          "goiY": "Việc chuẩn bị luôn làm trước khi vào Cài đặt.",
+          "giaiThich": "Chuẩn bị trước, mở Cài đặt, chờ cài xong, rồi máy khởi động lại để dùng bản mới.",
+          "dang": "sap-xep",
+          "buoc": [
+            "Lưu bài và cắm sạc",
+            "Mở Cài đặt, chọn Cập nhật",
+            "Chờ máy tải và cài bản mới",
+            "Máy khởi động lại, dùng tiếp"
+          ]
+        },
+        {
+          "id": "l1-d7-b3-c3",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 1,
+          "de": "Mỗi câu sau đúng hay sai?",
+          "goiY": "Máy nào chứa thông tin của em thì cũng cần bảo vệ.",
+          "giaiThich": "Cập nhật giúp sửa lỗi bảo mật. Cả điện thoại và máy tính đều cần khóa, và mã PIN phải giữ kín.",
+          "dang": "dung-sai",
+          "kieu": "dung-sai",
+          "nhanDinh": [
+            {
+              "chu": "Bản cập nhật thường sửa lỗi bảo mật.",
+              "dung": true
+            },
+            {
+              "chu": "Chỉ điện thoại cần khóa, máy tính thì không.",
+              "dung": false
+            },
+            {
+              "chu": "Mã PIN cần được giữ bí mật.",
+              "dung": true
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b3-c4",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 1,
+          "de": "Em muốn cài bản mới để máy an toàn hơn. Bấm vào mục phù hợp.",
+          "goiY": "Tìm mục có mũi tên quay vòng.",
+          "giaiThich": "Mục “Cập nhật phần mềm” giúp máy tải và cài bản mới từ nguồn chính thức.",
+          "dang": "bam-vung",
+          "hinh": "cai-dat-may",
+          "alt": "Màn hình Cài đặt với năm mục xếp thành danh sách",
+          "vung": [
+            {
+              "nhan": "Wi-Fi",
+              "x": 8,
+              "y": 18,
+              "w": 84,
+              "h": 14
+            },
+            {
+              "nhan": "Âm thanh",
+              "x": 8,
+              "y": 34,
+              "w": 84,
+              "h": 14
+            },
+            {
+              "nhan": "Cập nhật phần mềm",
+              "x": 8,
+              "y": 50,
+              "w": 84,
+              "h": 14
+            },
+            {
+              "nhan": "Hình nền",
+              "x": 8,
+              "y": 66,
+              "w": 84,
+              "h": 14
+            },
+            {
+              "nhan": "Ngôn ngữ",
+              "x": 8,
+              "y": 82,
+              "w": 84,
+              "h": 14
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b3-c5",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 2,
+          "de": "Nối mỗi cách mở khóa với việc em làm.",
+          "goiY": "Tưởng tượng em đang mở khóa bằng từng cách.",
+          "giaiThich": "Mã PIN cần nhập số, vân tay cần chạm, khuôn mặt cần nhìn camera, hình vẽ cần nối chấm.",
+          "dang": "noi-cap",
+          "cap": [
+            {
+              "trai": "Mã PIN",
+              "phai": "Nhập dãy số bí mật"
+            },
+            {
+              "trai": "Vân tay",
+              "phai": "Chạm ngón tay vào cảm biến"
+            },
+            {
+              "trai": "Khuôn mặt",
+              "phai": "Nhìn vào camera"
+            },
+            {
+              "trai": "Hình vẽ",
+              "phai": "Nối các chấm theo nét riêng"
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b3-c6",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 2,
+          "de": "Xếp mỗi việc vào đúng nhóm.",
+          "goiY": "Mã PIN nào ai cũng thử đầu tiên?",
+          "giaiThich": "Khóa máy và cập nhật giúp an toàn. Mã 0000 quá dễ đoán, và bỏ qua cập nhật để lại lỗi trong máy.",
+          "dang": "phan-loai",
+          "nhom": [
+            "Giúp máy an toàn",
+            "Dễ gặp nguy hiểm"
+          ],
+          "the": [
+            {
+              "chu": "Bật khóa màn hình",
+              "nhom": 0
+            },
+            {
+              "chu": "Cập nhật trong Cài đặt",
+              "nhom": 0
+            },
+            {
+              "chu": "Cho máy tự khóa sau vài phút",
+              "nhom": 0
+            },
+            {
+              "chu": "Đặt mã PIN là 0000",
+              "nhom": 1
+            },
+            {
+              "chu": "Cho người lạ mượn máy đã mở",
+              "nhom": 1
+            },
+            {
+              "chu": "Bỏ qua mọi bản cập nhật",
+              "nhom": 1
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b3-c7",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 1,
+          "de": "Điền từ còn thiếu: “Update” trong tiếng Việt là cập ___.",
+          "goiY": "Từ này có 4 chữ cái, bắt đầu bằng “nh”.",
+          "giaiThich": "Update nghĩa là cập nhật: cài bản mới cho máy hoặc ứng dụng.",
+          "dang": "nhap",
+          "chapNhan": [
+            "nhật",
+            "cập nhật",
+            "nhat",
+            "cap nhat"
+          ]
+        },
+        {
+          "id": "l1-d7-b3-c8",
+          "kyNang": "Khóa và cập nhật thiết bị",
+          "doKho": 2,
+          "de": "Trang web lạ hiện: “Máy sắp hỏng! Bấm để cập nhật!”. Em nên làm gì?",
+          "goiY": "Bản cập nhật thật nằm trong phần Cài đặt của máy.",
+          "giaiThich": "Đây có thể là thông báo giả. Em đóng trang, không bấm gì và báo người lớn.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Đóng trang và báo người lớn"
+            },
+            {
+              "chu": "Bấm ngay kẻo máy bị hỏng"
+            },
+            {
+              "chu": "Gửi trang đó cho cả lớp xem"
+            },
+            {
+              "chu": "Nhập mật khẩu để tiếp tục"
+            }
+          ],
+          "dapAn": 0
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-b4",
+      "ten": "Ứng dụng biết gì về em?",
+      "hinh": "xin-quyen",
+      "ghiNho": [
+        "Ứng dụng có thể xin vị trí, camera, micro.",
+        "Chỉ cho phép khi ứng dụng thật sự cần.",
+        "Có thể tắt quyền trong phần Cài đặt."
+      ],
+      "tuKhoa": [
+        {
+          "tu": "Quyền ứng dụng",
+          "nghia": "Điều ứng dụng xin phép được dùng trên máy."
+        },
+        {
+          "tu": "Vị trí",
+          "nghia": "Cho biết máy đang ở đâu."
+        },
+        {
+          "tu": "Micro",
+          "nghia": "Bộ phận ghi lại âm thanh."
+        },
+        {
+          "tu": "Camera",
+          "nghia": "Bộ phận chụp ảnh và quay phim."
+        }
+      ],
+      "the": [
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Ứng dụng xin phép em",
+          "hinh": "xin-quyen",
+          "alt": "Điện thoại hiện câu hỏi với hai nút Từ chối và Cho phép",
+          "chu": "Nhiều ứng dụng xin dùng vị trí, camera hoặc micro. Em có thể đồng ý hoặc từ chối."
+        },
+        {
+          "loai": "cham",
+          "tieuDe": "Ba quyền hay gặp",
+          "hinh": "ba-quyen",
+          "alt": "Ba biểu tượng: ghim bản đồ, máy ảnh và micro",
+          "chu": "Chạm vào từng biểu tượng để khám phá!",
+          "diem": [
+            {
+              "nhan": "Vị trí",
+              "x": 18,
+              "y": 82,
+              "chu": "Ứng dụng biết em đang ở đâu."
+            },
+            {
+              "nhan": "Camera",
+              "x": 50,
+              "y": 82,
+              "chu": "Ứng dụng chụp ảnh, quay phim được."
+            },
+            {
+              "nhan": "Micro",
+              "x": 82,
+              "y": 82,
+              "chu": "Ứng dụng ghi lại âm thanh quanh em."
+            }
+          ]
+        },
+        {
+          "loai": "lat",
+          "tieuDe": "Đố em!",
+          "hinh": "den-pin",
+          "alt": "Điện thoại bật đèn pin, bên cạnh là ghim bản đồ có dấu hỏi",
+          "truoc": "Ứng dụng đèn pin xin biết vị trí của em. Có hợp lý không?",
+          "sau": "Không hợp lý! Đèn pin chỉ cần bật sáng, không cần biết em ở đâu."
+        },
+        {
+          "loai": "so-sanh",
+          "tieuDe": "Hợp lý hay đáng ngờ?",
+          "trai": {
+            "ten": "Hợp lý",
+            "y": [
+              "Bản đồ xin vị trí",
+              "Gọi video xin camera",
+              "Ghi âm xin micro"
+            ]
+          },
+          "phai": {
+            "ten": "Đáng ngờ",
+            "y": [
+              "Đèn pin xin danh bạ",
+              "Xếp hình xin micro",
+              "Báo thức xin camera"
+            ]
+          }
+        },
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Đổi ý vẫn được!",
+          "hinh": "cong-tac-quyen",
+          "alt": "Màn hình cài đặt với ba công tắc, một công tắc đang tắt",
+          "chu": "Vào Cài đặt để xem và tắt quyền của ứng dụng. Em nên làm cùng bố mẹ nhé."
+        },
+        {
+          "loai": "tinh-huong",
+          "tieuDe": "Em sẽ làm gì?",
+          "hinh": "to-mau",
+          "alt": "Máy tính bảng hiện tranh tô màu và một biểu tượng micro",
+          "chu": "Trò chơi tô màu mới tải xin dùng micro của em.",
+          "luaChon": [
+            {
+              "chu": "Từ chối rồi hỏi bố mẹ",
+              "tot": true,
+              "phanHoi": "Giỏi lắm! Tô màu không cần nghe giọng em."
+            },
+            {
+              "chu": "Cho phép để chơi cho nhanh",
+              "tot": false,
+              "phanHoi": "Khoan đã! Hãy nghĩ xem tô màu có cần micro không nhé."
+            },
+            {
+              "chu": "Cho phép mọi quyền nó xin",
+              "tot": false,
+              "phanHoi": "Chưa an toàn. Chỉ nên cho quyền thật sự cần thôi."
+            }
+          ]
+        }
+      ],
+      "luyenTap": [
+        {
+          "id": "l1-d7-b4-c1",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 1,
+          "de": "Ứng dụng bản đồ chỉ đường cần quyền nào nhất?",
+          "goiY": "Muốn chỉ đường, ứng dụng phải biết em bắt đầu từ đâu.",
+          "giaiThich": "Bản đồ cần vị trí để biết em đang ở đâu và chỉ đường cho đúng.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Micro",
+              "hinh": "bt-micro"
+            },
+            {
+              "chu": "Danh bạ",
+              "hinh": "bt-danh-ba"
+            },
+            {
+              "chu": "Vị trí",
+              "hinh": "bt-vi-tri"
+            },
+            {
+              "chu": "Ảnh",
+              "hinh": "bt-anh"
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b4-c2",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 1,
+          "de": "Nối mỗi quyền với điều ứng dụng làm được.",
+          "goiY": "Mắt của máy thì nhìn, tai của máy thì nghe.",
+          "giaiThich": "Vị trí cho biết nơi em ở, camera chụp hình, micro ghi tiếng, danh bạ chứa số điện thoại.",
+          "dang": "noi-cap",
+          "cap": [
+            {
+              "trai": "Vị trí",
+              "phai": "Biết em đang ở đâu"
+            },
+            {
+              "trai": "Camera",
+              "phai": "Chụp ảnh và quay phim"
+            },
+            {
+              "trai": "Micro",
+              "phai": "Ghi lại giọng nói"
+            },
+            {
+              "trai": "Danh bạ",
+              "phai": "Xem số điện thoại người quen"
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b4-c3",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 2,
+          "de": "Mỗi lời xin quyền sau là hợp lý hay đáng ngờ?",
+          "goiY": "Hỏi: “Không có quyền này, ứng dụng còn chạy được không?”",
+          "giaiThich": "Gọi video cần camera, ghi âm cần micro, bản đồ cần vị trí. Ba ứng dụng còn lại không cần quyền đã xin.",
+          "dang": "phan-loai",
+          "nhom": [
+            "Hợp lý",
+            "Đáng ngờ"
+          ],
+          "the": [
+            {
+              "chu": "Gọi video xin camera",
+              "nhom": 0
+            },
+            {
+              "chu": "Ghi âm xin micro",
+              "nhom": 0
+            },
+            {
+              "chu": "Bản đồ xin vị trí",
+              "nhom": 0
+            },
+            {
+              "chu": "Đèn pin xin danh bạ",
+              "nhom": 1
+            },
+            {
+              "chu": "Xếp hình xin micro",
+              "nhom": 1
+            },
+            {
+              "chu": "Báo thức xin camera",
+              "nhom": 1
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b4-c4",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 1,
+          "de": "Mỗi câu sau đúng hay sai?",
+          "goiY": "Nhớ lại phần Cài đặt có những công tắc gì.",
+          "giaiThich": "Em có thể từ chối và tắt quyền bất cứ lúc nào. Ứng dụng có thể thu thập dữ liệu nên cần chọn kỹ.",
+          "dang": "dung-sai",
+          "kieu": "dung-sai",
+          "nhanDinh": [
+            {
+              "chu": "Em có thể từ chối khi ứng dụng xin quyền.",
+              "dung": true
+            },
+            {
+              "chu": "Đã cho phép thì không thể tắt quyền nữa.",
+              "dung": false
+            },
+            {
+              "chu": "Ứng dụng có thể thu thập dữ liệu về em.",
+              "dung": true
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b4-c5",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 2,
+          "de": "Em không muốn ứng dụng nghe giọng mình. Bấm vào công tắc cần tắt.",
+          "goiY": "Bộ phận nào của máy giống như đôi tai?",
+          "giaiThich": "Micro ghi lại âm thanh. Tắt quyền micro thì ứng dụng không nghe được giọng em.",
+          "dang": "bam-vung",
+          "hinh": "cai-dat-quyen",
+          "alt": "Màn hình quyền của ứng dụng với bốn công tắc đang bật",
+          "vung": [
+            {
+              "nhan": "Công tắc Vị trí",
+              "x": 8,
+              "y": 20,
+              "w": 84,
+              "h": 17
+            },
+            {
+              "nhan": "Công tắc Camera",
+              "x": 8,
+              "y": 39,
+              "w": 84,
+              "h": 17
+            },
+            {
+              "nhan": "Công tắc Micro",
+              "x": 8,
+              "y": 58,
+              "w": 84,
+              "h": 17
+            },
+            {
+              "nhan": "Công tắc Danh bạ",
+              "x": 8,
+              "y": 77,
+              "w": 84,
+              "h": 17
+            }
+          ],
+          "dapAn": 2
+        },
+        {
+          "id": "l1-d7-b4-c6",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 2,
+          "de": "Gọi video cần hai quyền nào để bạn thấy và nghe được em? (Chọn 2 đáp án)",
+          "goiY": "Một quyền để thấy hình, một quyền để nghe tiếng.",
+          "giaiThich": "Camera giúp bạn thấy em, micro giúp bạn nghe em nói.",
+          "dang": "chon-nhieu",
+          "luaChon": [
+            {
+              "chu": "Camera"
+            },
+            {
+              "chu": "Vị trí"
+            },
+            {
+              "chu": "Micro"
+            },
+            {
+              "chu": "Lịch"
+            }
+          ],
+          "dapAn": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "l1-d7-b4-c7",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 3,
+          "de": "Em cùng bố mẹ tắt quyền vị trí của một trò chơi. Xếp các bước theo thứ tự.",
+          "goiY": "Đi từ chỗ rộng nhất đến chỗ nhỏ nhất.",
+          "giaiThich": "Mở Cài đặt, chọn trò chơi, vào mục Quyền rồi mới tắt được Vị trí. Tên mục có thể hơi khác ở từng máy.",
+          "dang": "sap-xep",
+          "buoc": [
+            "Mở phần Cài đặt của máy",
+            "Tìm và chọn tên trò chơi",
+            "Mở mục Quyền của trò chơi",
+            "Tắt quyền Vị trí"
+          ]
+        },
+        {
+          "id": "l1-d7-b4-c8",
+          "kyNang": "Quản lý quyền của ứng dụng",
+          "doKho": 1,
+          "de": "Bộ phận nào của máy dùng để chụp ảnh và quay phim? Gõ tên của nó.",
+          "goiY": "Nó giống như con mắt của điện thoại.",
+          "giaiThich": "Đó là camera, còn gọi là máy ảnh. Chỉ cho ứng dụng dùng camera khi thật sự cần.",
+          "dang": "nhap",
+          "chapNhan": [
+            "camera",
+            "máy ảnh",
+            "may anh",
+            "webcam",
+            "ca mê ra",
+            "máy quay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-b5",
+      "ten": "Ngồi đúng, nghỉ mắt",
+      "hinh": "tu-the-dung",
+      "ghiNho": [
+        "Lưng thẳng, chân chạm sàn, mắt cách màn hình một cánh tay.",
+        "Cứ 20 phút, nhìn xa 6 mét trong 20 giây.",
+        "Phòng đủ sáng. Cất máy trước giờ ngủ."
+      ],
+      "tuKhoa": [
+        {
+          "tu": "Tư thế",
+          "nghia": "Cách em đặt đầu, lưng, tay và chân khi ngồi."
+        },
+        {
+          "tu": "Quy tắc 20–20–20",
+          "nghia": "20 phút nghỉ một lần, nhìn xa 6 mét, trong 20 giây."
+        }
+      ],
+      "the": [
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Vì sao cần ngồi đúng?",
+          "hinh": "moi-lung",
+          "alt": "Bạn nhỏ ngồi gù lưng trước máy tính, lưng có dấu mỏi",
+          "chu": "Ngồi sai lâu dễ mỏi lưng và mỏi cổ. Ngồi đúng giúp em khỏe và học tốt hơn."
+        },
+        {
+          "loai": "cham",
+          "tieuDe": "Tư thế đúng",
+          "hinh": "tu-the-dung",
+          "alt": "Bạn nhỏ ngồi thẳng lưng trước máy tính",
+          "chu": "Chạm vào từng điểm trên hình nhé!",
+          "diem": [
+            {
+              "nhan": "Mắt",
+              "x": 41,
+              "y": 26,
+              "chu": "Cách màn hình khoảng một cánh tay."
+            },
+            {
+              "nhan": "Lưng",
+              "x": 28,
+              "y": 55,
+              "chu": "Giữ thẳng và tựa vào ghế."
+            },
+            {
+              "nhan": "Tay",
+              "x": 54,
+              "y": 55,
+              "chu": "Khuỷu tay gập vuông, cổ tay thẳng."
+            },
+            {
+              "nhan": "Chân",
+              "x": 47,
+              "y": 90,
+              "chu": "Bàn chân đặt phẳng trên sàn."
+            }
+          ]
+        },
+        {
+          "loai": "khai-niem",
+          "tieuDe": "Quy tắc 20–20–20",
+          "hinh": "quy-tac-20",
+          "alt": "Đồng hồ, cái cây ở xa và con mắt đang nghỉ",
+          "chu": "Cứ 20 phút, em nhìn xa khoảng 6 mét. Hãy nhìn trong 20 giây để mắt được nghỉ."
+        },
+        {
+          "loai": "so-sanh",
+          "tieuDe": "Khi dùng máy",
+          "trai": {
+            "ten": "Nên",
+            "y": [
+              "Bật đèn đủ sáng",
+              "Đứng dậy vận động",
+              "Chớp mắt thường xuyên"
+            ]
+          },
+          "phai": {
+            "ten": "Không nên",
+            "y": [
+              "Nằm xem điện thoại",
+              "Dùng máy trong phòng tối",
+              "Chơi liên tục nhiều giờ"
+            ]
+          }
+        },
+        {
+          "loai": "lat",
+          "tieuDe": "Đố em!",
+          "hinh": "gio-ngu",
+          "alt": "Phòng ngủ có trăng sao, điện thoại nằm trong chiếc hộp",
+          "truoc": "Vì sao nên cất máy trước khi ngủ?",
+          "sau": "Màn hình sáng và trò chơi làm em khó ngủ. Hãy cất máy khoảng một giờ trước khi ngủ."
+        },
+        {
+          "loai": "tinh-huong",
+          "tieuDe": "Em sẽ làm gì?",
+          "hinh": "moi-mat",
+          "alt": "Bạn nhỏ dụi mắt trước màn hình máy tính",
+          "chu": "Em học trên máy đã lâu và thấy mỏi mắt.",
+          "luaChon": [
+            {
+              "chu": "Nhìn ra xa, đứng dậy vận động",
+              "tot": true,
+              "phanHoi": "Đúng rồi! Mắt và cơ thể em sẽ dễ chịu hơn."
+            },
+            {
+              "chu": "Cúi sát màn hình để nhìn rõ",
+              "tot": false,
+              "phanHoi": "Nhìn gần làm mắt mỏi thêm đó. Mình thử cách khác nhé!"
+            },
+            {
+              "chu": "Tắt đèn cho đỡ chói",
+              "tot": false,
+              "phanHoi": "Phòng tối khiến mắt phải làm việc nhiều hơn đó."
+            }
+          ]
+        }
+      ],
+      "luyenTap": [
+        {
+          "id": "l1-d7-b5-c1",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 1,
+          "de": "Khi ngồi học, phần nào của cơ thể cần đặt phẳng trên sàn? Bấm vào hình.",
+          "goiY": "Hãy nhìn phần thấp nhất của bạn nhỏ.",
+          "giaiThich": "Bàn chân đặt phẳng trên sàn giúp em ngồi vững và đỡ mỏi.",
+          "dang": "bam-vung",
+          "hinh": "tu-the-dung",
+          "alt": "Bạn nhỏ ngồi trên ghế trước máy tính",
+          "vung": [
+            {
+              "nhan": "Đầu",
+              "x": 30,
+              "y": 10,
+              "w": 20,
+              "h": 27
+            },
+            {
+              "nhan": "Lưng",
+              "x": 20,
+              "y": 39,
+              "w": 16,
+              "h": 29
+            },
+            {
+              "nhan": "Bàn tay",
+              "x": 47,
+              "y": 46,
+              "w": 14,
+              "h": 16
+            },
+            {
+              "nhan": "Bàn chân",
+              "x": 38,
+              "y": 82,
+              "w": 18,
+              "h": 14
+            }
+          ],
+          "dapAn": 3
+        },
+        {
+          "id": "l1-d7-b5-c2",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 2,
+          "de": "Để mắt được nghỉ, em nên nhìn ra xa khoảng bao nhiêu mét? Gõ một số.",
+          "goiY": "Khoảng bằng chiều dài một phòng học nhỏ, ít hơn 10.",
+          "giaiThich": "Nhìn xa khoảng 6 mét trong 20 giây giúp mắt được thư giãn.",
+          "dang": "nhap",
+          "chapNhan": [
+            "6",
+            "6 mét",
+            "6m",
+            "6 m",
+            "sáu",
+            "sáu mét"
+          ]
+        },
+        {
+          "id": "l1-d7-b5-c3",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 1,
+          "de": "Mắt em nên cách màn hình máy tính khoảng bao nhiêu?",
+          "goiY": "Thử duỗi thẳng tay về phía màn hình.",
+          "giaiThich": "Khoảng cách tốt là chừng một cánh tay, để mắt không phải nhìn quá gần.",
+          "dang": "chon-mot",
+          "luaChon": [
+            {
+              "chu": "Khoảng một gang tay"
+            },
+            {
+              "chu": "Khoảng một cánh tay"
+            },
+            {
+              "chu": "Khoảng một ngón tay"
+            },
+            {
+              "chu": "Khoảng một bàn tay"
+            }
+          ],
+          "dapAn": 1
+        },
+        {
+          "id": "l1-d7-b5-c4",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 1,
+          "de": "Xếp mỗi thói quen vào đúng nhóm.",
+          "goiY": "Thói quen nào khiến cổ, lưng hoặc mắt bị mỏi?",
+          "giaiThich": "Ngồi thẳng, đủ sáng và vận động giúp em khỏe. Nằm, cúi cổ hay chơi quá lâu làm cơ thể mỏi.",
+          "dang": "phan-loai",
+          "nhom": [
+            "Tốt cho cơ thể",
+            "Không tốt"
+          ],
+          "the": [
+            {
+              "chu": "Lưng thẳng, tựa vào ghế",
+              "nhom": 0
+            },
+            {
+              "chu": "Bật đèn khi dùng máy",
+              "nhom": 0
+            },
+            {
+              "chu": "Đứng dậy vận động",
+              "nhom": 0
+            },
+            {
+              "chu": "Nằm xem điện thoại",
+              "nhom": 1
+            },
+            {
+              "chu": "Cúi gập cổ nhìn màn hình",
+              "nhom": 1
+            },
+            {
+              "chu": "Chơi liên tục ba giờ",
+              "nhom": 1
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b5-c5",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 2,
+          "de": "Khi mỏi mắt vì nhìn màn hình, em nên làm gì? (Chọn 2 đáp án)",
+          "goiY": "Chọn những việc giúp mắt được thư giãn nhẹ nhàng.",
+          "giaiThich": "Nhìn ra xa và chớp mắt giúp mắt bớt khô, bớt mỏi. Dụi mạnh có thể làm đau mắt.",
+          "dang": "chon-nhieu",
+          "luaChon": [
+            {
+              "chu": "Dụi mắt thật mạnh"
+            },
+            {
+              "chu": "Nhìn ra xa một lúc"
+            },
+            {
+              "chu": "Nhìn gần màn hình hơn"
+            },
+            {
+              "chu": "Chớp mắt nhiều lần"
+            },
+            {
+              "chu": "Tăng độ sáng hết cỡ"
+            }
+          ],
+          "dapAn": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "l1-d7-b5-c6",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 2,
+          "de": "Nối mỗi bộ phận với cách đặt đúng khi dùng máy tính.",
+          "goiY": "Đi từ trên xuống dưới cơ thể em.",
+          "giaiThich": "Mắt cách màn hình một cánh tay, lưng tựa ghế, cổ tay thẳng, bàn chân phẳng trên sàn.",
+          "dang": "noi-cap",
+          "cap": [
+            {
+              "trai": "Mắt",
+              "phai": "Cách màn hình một cánh tay"
+            },
+            {
+              "trai": "Lưng",
+              "phai": "Thẳng và tựa vào ghế"
+            },
+            {
+              "trai": "Cổ tay",
+              "phai": "Giữ thẳng khi gõ phím"
+            },
+            {
+              "trai": "Bàn chân",
+              "phai": "Đặt phẳng trên sàn"
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b5-c7",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 1,
+          "de": "Mỗi câu sau đúng hay sai?",
+          "goiY": "Nhớ lại những gì làm mắt và lưng em dễ chịu.",
+          "giaiThich": "Nghỉ giải lao tốt cho cơ thể. Phòng tối làm mỏi mắt, ngồi sai lâu có thể đau lưng.",
+          "dang": "dung-sai",
+          "kieu": "dung-sai",
+          "nhanDinh": [
+            {
+              "chu": "Nên nghỉ giải lao khi dùng máy lâu.",
+              "dung": true
+            },
+            {
+              "chu": "Dùng máy trong phòng tối tốt cho mắt.",
+              "dung": false
+            },
+            {
+              "chu": "Ngồi sai tư thế lâu có thể gây đau lưng.",
+              "dung": true
+            }
+          ]
+        },
+        {
+          "id": "l1-d7-b5-c8",
+          "kyNang": "Tư thế ngồi và nghỉ mắt",
+          "doKho": 2,
+          "de": "Xếp các bước nghỉ mắt theo quy tắc 20–20–20.",
+          "goiY": "Mắt làm việc trước, sau đó mới nghỉ.",
+          "giaiThich": "Học 20 phút, rời mắt khỏi màn hình, nhìn xa 20 giây rồi học tiếp.",
+          "dang": "sap-xep",
+          "buoc": [
+            "Học trên máy khoảng 20 phút",
+            "Rời mắt khỏi màn hình",
+            "Nhìn vật ở xa trong 20 giây",
+            "Quay lại học tiếp"
+          ]
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "l1-d7-t01",
+      "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+      "doKho": 1,
+      "de": "Cách nào giúp máy tính tránh bị nhiễm virus?",
+      "goiY": "Nghĩ về nơi em lấy ứng dụng.",
+      "giaiThich": "Kho ứng dụng chính thức kiểm tra ứng dụng trước, nên an toàn hơn trang web lạ.",
+      "dang": "chon-mot",
+      "luaChon": [
+        {
+          "chu": "Mở mọi tệp để kiểm tra"
+        },
+        {
+          "chu": "Tắt phần mềm diệt virus"
+        },
+        {
+          "chu": "Tải trò chơi từ trang web lạ"
+        },
+        {
+          "chu": "Tải ứng dụng từ kho chính thức"
+        }
+      ],
+      "dapAn": 3
+    },
+    {
+      "id": "l1-d7-t02",
+      "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+      "doKho": 2,
+      "de": "Việc nào có thể làm máy bị nhiễm virus? (Chọn 2 đáp án)",
+      "goiY": "Virus thường ẩn trong những thứ đến từ người lạ.",
+      "giaiThich": "Tệp của người lạ và phần mềm từ trang lạ có thể chứa virus.",
+      "dang": "chon-nhieu",
+      "luaChon": [
+        {
+          "chu": "Mở tệp đính kèm từ người lạ"
+        },
+        {
+          "chu": "Gõ bài văn trên máy"
+        },
+        {
+          "chu": "Chỉnh âm lượng của loa"
+        },
+        {
+          "chu": "Cài phần mềm từ trang lạ"
+        },
+        {
+          "chu": "Lau sạch màn hình"
+        }
+      ],
+      "dapAn": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "l1-d7-t03",
+      "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+      "doKho": 2,
+      "de": "Xếp mỗi tin nhắn vào đúng nhóm.",
+      "goiY": "Tin nào giục em hoặc hỏi điều bí mật?",
+      "giaiThich": "Tin xin mã, xin mật khẩu hoặc giục bấm liên kết đều đáng ngờ. Hãy kể với người lớn.",
+      "dang": "phan-loai",
+      "nhom": [
+        "Bình thường",
+        "Đáng ngờ"
+      ],
+      "the": [
+        {
+          "chu": "Cô nhắc nộp bài trên nhóm lớp",
+          "nhom": 0
+        },
+        {
+          "chu": "Mẹ hỏi mấy giờ em tan học",
+          "nhom": 0
+        },
+        {
+          "chu": "Bạn cùng lớp hỏi bài Toán",
+          "nhom": 0
+        },
+        {
+          "chu": "Người lạ xin mã đăng nhập",
+          "nhom": 1
+        },
+        {
+          "chu": "“Bấm ngay để nhận 1 tỉ đồng!”",
+          "nhom": 1
+        },
+        {
+          "chu": "“Gửi mật khẩu kẻo bị khóa!”",
+          "nhom": 1
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-t04",
+      "kyNang": "Nhận biết virus, thư rác, lừa đảo",
+      "doKho": 2,
+      "de": "Người lạ nhắn: “Cô là nhân viên trò chơi, gửi mật khẩu để nhận quà”. Đây là gì?",
+      "goiY": "Nhân viên thật có cần biết điều bí mật của em không?",
+      "giaiThich": "Người này giả danh để lấy tài khoản. Nhân viên thật không hỏi mật khẩu.",
+      "dang": "chon-mot",
+      "luaChon": [
+        {
+          "chu": "Trò lừa để lấy tài khoản"
+        },
+        {
+          "chu": "Thông báo cập nhật máy"
+        },
+        {
+          "chu": "Lời mời kết bạn bình thường"
+        },
+        {
+          "chu": "Tin nhắn của bạn cùng lớp"
+        }
+      ],
+      "dapAn": 0
+    },
+    {
+      "id": "l1-d7-t05",
+      "kyNang": "Tạo và giữ mật khẩu",
+      "doKho": 1,
+      "de": "Vì sao không nên lấy ngày sinh làm mật khẩu?",
+      "goiY": "Có bao nhiêu người biết sinh nhật của em?",
+      "giaiThich": "Nhiều người biết ngày sinh của em nên họ dễ đoán ra mật khẩu.",
+      "dang": "chon-mot",
+      "luaChon": [
+        {
+          "chu": "Vì máy không gõ được số"
+        },
+        {
+          "chu": "Vì người khác dễ đoán ra"
+        },
+        {
+          "chu": "Vì mật khẩu chỉ gồm chữ"
+        },
+        {
+          "chu": "Vì ngày sinh rất khó nhớ"
+        }
+      ],
+      "dapAn": 1
+    },
+    {
+      "id": "l1-d7-t06",
+      "kyNang": "Tạo và giữ mật khẩu",
+      "doKho": 2,
+      "de": "Bấm vào mật khẩu mạnh nhất.",
+      "goiY": "Tìm mật khẩu có nhiều loại ký tự nhất.",
+      "giaiThich": "Rong8!Bay3?Cao dài, có chữ hoa, chữ thường, số và ký hiệu.",
+      "dang": "bam-vung",
+      "hinh": "bon-mat-khau",
+      "alt": "Bốn tấm thẻ, mỗi thẻ ghi một mật khẩu",
+      "vung": [
+        {
+          "nhan": "87654321",
+          "x": 5,
+          "y": 10,
+          "w": 42,
+          "h": 36
+        },
+        {
+          "nhan": "hocsinh",
+          "x": 53,
+          "y": 10,
+          "w": 42,
+          "h": 36
+        },
+        {
+          "nhan": "Lan2016",
+          "x": 5,
+          "y": 54,
+          "w": 42,
+          "h": 36
+        },
+        {
+          "nhan": "Rong8!Bay3?Cao",
+          "x": 53,
+          "y": 54,
+          "w": 42,
+          "h": 36
+        }
+      ],
+      "dapAn": 3
+    },
+    {
+      "id": "l1-d7-t07",
+      "kyNang": "Tạo và giữ mật khẩu",
+      "doKho": 1,
+      "de": "Mỗi câu sau đúng hay sai?",
+      "goiY": "Nghĩ xem điều gì xảy ra nếu một mật khẩu bị lộ.",
+      "giaiThich": "Mật khẩu dài, trộn nhiều ký tự thì khó đoán. Hãy giữ bí mật và dùng mật khẩu khác nhau.",
+      "dang": "dung-sai",
+      "kieu": "dung-sai",
+      "nhanDinh": [
+        {
+          "chu": "Mật khẩu dài, trộn nhiều loại ký tự thì khó đoán.",
+          "dung": true
+        },
+        {
+          "chu": "Nên cho bạn thân biết mật khẩu của em.",
+          "dung": false
+        },
+        {
+          "chu": "Nên dùng một mật khẩu cho mọi tài khoản.",
+          "dung": false
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-t08",
+      "kyNang": "Tạo và giữ mật khẩu",
+      "doKho": 3,
+      "de": "Em tạo mật khẩu cho tài khoản mới. Xếp các bước theo thứ tự.",
+      "goiY": "Phải nghĩ xong mật khẩu rồi mới nhập.",
+      "giaiThich": "Nghĩ cụm từ, thêm số và ký hiệu, nhập vào ô, rồi nhập lại để xác nhận.",
+      "dang": "sap-xep",
+      "buoc": [
+        "Nghĩ một cụm từ dài, dễ nhớ",
+        "Thêm số và ký hiệu vào",
+        "Nhập mật khẩu vào ô tạo mới",
+        "Nhập lại để xác nhận"
+      ]
+    },
+    {
+      "id": "l1-d7-t09",
+      "kyNang": "Khóa và cập nhật thiết bị",
+      "doKho": 2,
+      "de": "Nối mỗi cách bảo vệ với lợi ích của nó.",
+      "goiY": "Mỗi lợi ích nhắc tới một từ gần với cách bảo vệ.",
+      "giaiThich": "Khóa màn hình chặn người mở máy, cập nhật vá lỗi, diệt virus chặn chương trình xấu, mật khẩu mạnh khó đoán.",
+      "dang": "noi-cap",
+      "cap": [
+        {
+          "trai": "Khóa màn hình",
+          "phai": "Không ai tự mở máy khi em vắng"
+        },
+        {
+          "trai": "Cập nhật phần mềm",
+          "phai": "Vá các lỗi trong bản cũ"
+        },
+        {
+          "trai": "Phần mềm diệt virus",
+          "phai": "Tìm và chặn chương trình xấu"
+        },
+        {
+          "trai": "Mật khẩu mạnh",
+          "phai": "Kẻ xấu khó đoán ra"
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-t10",
+      "kyNang": "Khóa và cập nhật thiết bị",
+      "doKho": 1,
+      "de": "Em nên tải bản cập nhật của ứng dụng ở đâu?",
+      "goiY": "Nơi bố mẹ thường tải ứng dụng về máy.",
+      "giaiThich": "Kho ứng dụng chính thức là nơi an toàn để tải và cập nhật.",
+      "dang": "chon-mot",
+      "luaChon": [
+        {
+          "chu": "Trong thư của người lạ"
+        },
+        {
+          "chu": "Trên trang web quảng cáo"
+        },
+        {
+          "chu": "Trong kho ứng dụng chính thức"
+        },
+        {
+          "chu": "Trong tin nhắn trúng thưởng"
+        }
+      ],
+      "dapAn": 2
+    },
+    {
+      "id": "l1-d7-t11",
+      "kyNang": "Khóa và cập nhật thiết bị",
+      "doKho": 1,
+      "de": "Dãy số bí mật dùng để mở khóa điện thoại gọi là mã gì? Gõ 3 chữ cái.",
+      "goiY": "Từ này viết giống tên bộ phận chứa điện của máy.",
+      "giaiThich": "Đó là mã PIN. Em nên chọn số khó đoán và giữ bí mật.",
+      "dang": "nhap",
+      "chapNhan": [
+        "PIN",
+        "mã PIN",
+        "ma PIN"
+      ]
+    },
+    {
+      "id": "l1-d7-t12",
+      "kyNang": "Quản lý quyền của ứng dụng",
+      "doKho": 2,
+      "de": "Nối mỗi ứng dụng với quyền nó thật sự cần.",
+      "goiY": "Ứng dụng này làm việc với hình, với tiếng hay với nơi chốn?",
+      "giaiThich": "Chỉ đường cần vị trí, ghi âm cần micro, chụp ảnh cần camera.",
+      "dang": "noi-cap",
+      "cap": [
+        {
+          "trai": "Chỉ đường",
+          "phai": "Vị trí"
+        },
+        {
+          "trai": "Ghi âm",
+          "phai": "Micro"
+        },
+        {
+          "trai": "Chụp ảnh",
+          "phai": "Camera"
+        }
+      ]
+    },
+    {
+      "id": "l1-d7-t13",
+      "kyNang": "Quản lý quyền của ứng dụng",
+      "doKho": 2,
+      "de": "Ứng dụng máy tính cầm tay xin xem danh bạ. Em nên làm gì?",
+      "goiY": "Làm phép cộng có cần số điện thoại của ai không?",
+      "giaiThich": "Tính toán không cần danh bạ. Em nên từ chối và hỏi người lớn.",
+      "dang": "chon-mot",
+      "luaChon": [
+        {
+          "chu": "Cho phép ngay để dùng"
+        },
+        {
+          "chu": "Từ chối và hỏi người lớn"
+        },
+        {
+          "chu": "Gửi danh bạ cho bạn bè"
+        },
+        {
+          "chu": "Cho phép rồi tắt máy"
+        }
+      ],
+      "dapAn": 1
+    },
+    {
+      "id": "l1-d7-t14",
+      "kyNang": "Tư thế ngồi và nghỉ mắt",
+      "doKho": 1,
+      "de": "Bấm vào bạn đang ngồi đúng tư thế.",
+      "goiY": "Nhìn lưng và khoảng cách từ mắt đến màn hình.",
+      "giaiThich": "Bạn B ngồi thẳng lưng, chân chạm sàn và mắt cách xa màn hình.",
+      "dang": "bam-vung",
+      "hinh": "ba-tu-the",
+      "alt": "Ba bạn nhỏ A, B, C dùng máy tính với ba tư thế khác nhau",
+      "vung": [
+        {
+          "nhan": "Bạn A: lưng cong, mặt sát màn hình",
+          "x": 2,
+          "y": 10,
+          "w": 31,
+          "h": 80
+        },
+        {
+          "nhan": "Bạn B: lưng thẳng, chân chạm sàn",
+          "x": 34.5,
+          "y": 10,
+          "w": 31,
+          "h": 80
+        },
+        {
+          "nhan": "Bạn C: ngả người, chân gác lên bàn",
+          "x": 67,
+          "y": 10,
+          "w": 31,
+          "h": 80
+        }
+      ],
+      "dapAn": 1
+    },
+    {
+      "id": "l1-d7-t15",
+      "kyNang": "Tư thế ngồi và nghỉ mắt",
+      "doKho": 2,
+      "de": "Việc nào tốt cho sức khỏe khi dùng máy? (Chọn 3 đáp án)",
+      "goiY": "Nghĩ về lưng, mắt và ánh sáng trong phòng.",
+      "giaiThich": "Ngồi thẳng, nghỉ mắt và đủ ánh sáng giúp em khỏe. Dùng máy đến khuya làm em thiếu ngủ.",
+      "dang": "chon-nhieu",
+      "luaChon": [
+        {
+          "chu": "Ngồi thẳng lưng"
+        },
+        {
+          "chu": "Dùng máy đến khuya"
+        },
+        {
+          "chu": "Nghỉ mắt sau mỗi 20 phút"
+        },
+        {
+          "chu": "Để phòng đủ sáng"
+        },
+        {
+          "chu": "Ngồi yên nhiều giờ liền"
+        }
+      ],
+      "dapAn": [
+        0,
+        2,
+        3
+      ]
+    }
+  ],
+  "phieu": {
+    "baiTap": [
+      {
+        "kieu": "noi",
+        "de": "Nối mỗi từ ở cột trái với ý nghĩa ở cột phải.",
+        "cap": [
+          {
+            "trai": "Virus máy tính",
+            "phai": "Chương trình xấu làm hại máy"
+          },
+          {
+            "trai": "Thư rác",
+            "phai": "Quảng cáo gửi hàng loạt"
+          },
+          {
+            "trai": "Lừa đảo",
+            "phai": "Giả danh để lấy thông tin"
+          },
+          {
+            "trai": "Cập nhật",
+            "phai": "Cài bản mới để vá lỗi"
+          },
+          {
+            "trai": "Mã PIN",
+            "phai": "Dãy số bí mật để mở máy"
+          }
+        ],
+        "loiHayGap": "Nhầm thư rác với lừa đảo. Thư rác chủ yếu là quảng cáo; lừa đảo thì giả danh để lấy thông tin. Một lá thư có thể vừa là thư rác vừa lừa đảo."
+      },
+      {
+        "kieu": "dien",
+        "de": "Chọn từ trong khung để điền vào chỗ trống. Mỗi từ dùng một lần.",
+        "tuChoSan": [
+          "ký hiệu",
+          "khóa màn hình",
+          "vị trí",
+          "người lớn",
+          "20"
+        ],
+        "cau": [
+          {
+            "chu": "Mật khẩu mạnh có chữ hoa, chữ thường, số và ___.",
+            "dapAn": "ký hiệu"
+          },
+          {
+            "chu": "Khi rời máy, em nhớ ___.",
+            "dapAn": "khóa màn hình"
+          },
+          {
+            "chu": "Ứng dụng bản đồ cần biết ___ của em để chỉ đường.",
+            "dapAn": "vị trí"
+          },
+          {
+            "chu": "Gặp tin nhắn lạ, em kể ngay với ___.",
+            "dapAn": "người lớn"
+          },
+          {
+            "chu": "Cứ ___ phút nhìn màn hình, em cho mắt nghỉ một lần.",
+            "dapAn": "20"
+          }
+        ],
+        "loiHayGap": "Quên “ký hiệu” khi kể các phần của mật khẩu mạnh, hoặc nhầm ký hiệu với chữ số."
+      },
+      {
+        "kieu": "khoanh",
+        "de": "Khoanh tròn chữ cái trước câu trả lời đúng.",
+        "cau": [
+          {
+            "chu": "Mật khẩu nào mạnh nhất?",
+            "luaChon": [
+              "Hoa2015",
+              "12345678",
+              "Gio4&May9!Bay"
+            ],
+            "dapAn": 2
+          },
+          {
+            "chu": "Ứng dụng nào cần dùng micro?",
+            "luaChon": [
+              "Đèn pin",
+              "Ghi âm",
+              "Lịch"
+            ],
+            "dapAn": 1
+          },
+          {
+            "chu": "Cách nào ngồi đúng?",
+            "luaChon": [
+              "Lưng thẳng, chân chạm sàn",
+              "Nằm sấp trên giường",
+              "Cúi sát màn hình"
+            ],
+            "dapAn": 0
+          },
+          {
+            "chu": "Nên cập nhật máy từ đâu?",
+            "luaChon": [
+              "Trang web lạ",
+              "Phần Cài đặt",
+              "Thư quảng cáo"
+            ],
+            "dapAn": 1
+          }
+        ],
+        "loiHayGap": "Chọn “Hoa2015” vì thấy có chữ hoa và số. Mật khẩu này ngắn, lại chứa tên và năm nên vẫn dễ đoán."
+      },
+      {
+        "kieu": "tinh-huong",
+        "de": "Đọc tình huống rồi viết cách em xử lý.",
+        "tinhHuong": "Nam nhận được tin nhắn: “Chúc mừng! Bạn trúng máy tính bảng. Hãy gửi mật khẩu trong 5 phút để nhận quà.” Theo em, tin nhắn có những dấu hiệu đáng ngờ nào? Nam nên làm gì?",
+        "soDong": 4,
+        "goiYTraLoi": [
+          "Dấu hiệu: người gửi lạ, báo trúng thưởng bất ngờ, giục làm gấp trong 5 phút, hỏi mật khẩu.",
+          "Nam nên: không trả lời, không bấm liên kết, không gửi mật khẩu.",
+          "Nam kể với bố mẹ hoặc thầy cô, rồi cùng người lớn xóa và chặn tin."
+        ],
+        "loiHayGap": "Chỉ viết “xóa tin” mà quên kể với người lớn. Hãy nhắc các em luôn kể lại, vì đó không phải lỗi của em."
+      },
+      {
+        "kieu": "tinh-huong",
+        "de": "Viết kế hoạch của em.",
+        "tinhHuong": "Em sẽ học trên máy tính trong 40 phút. Hãy viết ba việc em làm để bảo vệ mắt và lưng.",
+        "soDong": 3,
+        "goiYTraLoi": [
+          "Ngồi thẳng, tựa lưng vào ghế, chân chạm sàn, mắt cách màn hình một cánh tay.",
+          "Sau 20 phút, nhìn ra xa khoảng 6 mét trong 20 giây.",
+          "Bật đèn đủ sáng; đứng dậy vận động khi học xong.",
+          "Chấp nhận các ý đúng khác của học sinh."
+        ],
+        "loiHayGap": "Nhớ “20 phút” nhưng quên phải nhìn ra xa. Chuyển sang nhìn điện thoại thì mắt vẫn chưa được nghỉ."
+      }
+    ]
+  }
+}
